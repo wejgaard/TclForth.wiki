@@ -60,5 +60,7 @@ The value of V is 33
 ok> 
 }}}
 Variables are substituted in strings. Add a $ to retrieve the value.
+
 --
+
 !TclForth is just Forth - with a twist.
