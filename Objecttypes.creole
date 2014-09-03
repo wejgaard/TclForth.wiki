@@ -1,4 +1,3 @@
-=!ObjectTypes=
 The data elements of !TclForth are created as objecttypes using a simple effective object mechanism. Objecttypes have private data and access methods that are activated by messages. There is no inheritance, objects are static with early binding. For details see the definitions in the file forth.fth.
 
 Example: The objecttype 'variable' creates an associative array 'variable' where the names are messages and the values are the methods of this objecttype.
