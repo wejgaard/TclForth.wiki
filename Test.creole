@@ -1,4 +1,3 @@
-
 ==An introductory Tour==
 
 The usual Forth stack action.
