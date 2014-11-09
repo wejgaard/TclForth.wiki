@@ -16,4 +16,4 @@ The action of the compiler words is defined in the Forth system module. For exam
 
 ###Code window###
 
-You can inspect the compiled Tcl code in the optional code window. Open it in the Setupmenu.
+You can inspect the compiled Tcl code in the code window in the console. (Open the window in the Setupmenu.)
