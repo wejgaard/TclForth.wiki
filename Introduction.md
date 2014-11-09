@@ -36,17 +36,17 @@ Hello World!
 ok>
 ```
 
-###Discussion###
+####Discussion###
 
 The only change needed to convert a Tcl command into a Forth word was the addition of ``` "set text [pop] ;" ``` in front of the code, which turns the stack argument 'text' into a local variable with this name. And we need a stack for the parameter, of course.
 
-###Words###
+####Words###
 
 TclForth provides the standard set of Forth words as far as they make sense. Lookup the words in the files forth.fth and tk.fth. And see how the words are used in console.fth.
 
 To really use TclForth you will want some knowledge of Tcl. At least an overview of all the commands and features and how to use them.
 
-###Books###
+####Books###
 Brent B. Welch and Jeffrey Hobbs, Practical Programming in Tcl and Tk, 4. edition, Prentice Hall, 2003 --
 This book contains all you might want to know deep into the Tcl system and is highly recommended.
 It covers Tcl up to version 8.4.
@@ -56,7 +56,7 @@ It is a complete revision of the first edition that describes Tcl version 8.5, t
 
 Version 8.5 added dictionaries and themed widgets.
 
-###Web###
+####Web###
 
 *Tutorial*:  https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html
 
