@@ -1,4 +1,3 @@
-
 The parameter stack implies postfix notation. Postfix follows from transferring parameters on a stack.
 
 ###Operational###
@@ -16,9 +15,9 @@ Postfix notes how it is done, it is operational notation that describes how the 
 
 ###Formal notation has a price: Complexity###
 
-You know the result of 2+3, now what is `2+3*4` ? No problem either, but note that you need an additional rule, the rule of precedence of arithmetic operators. And so does the compiler. Or you could use parentheses (another rule for you and the compiler) to specify `(2+3)*4`.
+You know the result of 2+3, now what is 2+3*4 ? No problem either, but note that you need an additional rule, the rule of precedence of arithmetic operators. And so does the compiler. Or you could use parentheses (another rule for you and the compiler) to specify (2+3)*4.
 
-In postfix notation no additional rules are needed. You write `2 3 + 4 * +`  or `2 3 4 * +`
+In postfix notation no additional rules are needed. You write 2 3 + 4 * +  or 2 3 4 * +
 
 The complexity of infix notation is easily handled even in simple calculators, so why worry?
 Because this is a fundamental problem in software. Each new level of formalism breeds new complexity. For you and for the compiler and interpreter.
