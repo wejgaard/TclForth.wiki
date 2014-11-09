@@ -2,14 +2,15 @@ The data elements of TclForth are created as objecttypes using a simple effectiv
 
 Example: The objecttype 'variable' creates an associative array 'variable' where the names are messages and the values are the methods of this objecttype.
 
-{{{
-objecttype variable
-     instance  {set obj [pop]}
-     {}        {push $obj}
-     get       {push $obj}
-     put       {set obj [pop]}
-        ....
-}}}
+```
+    objecttype variable
+         instance  {set obj [pop]}
+         {}        {push $obj}
+         get       {push $obj}
+         put       {set obj [pop]}
+         ....
+```
+
 
 Notes:
 
@@ -17,19 +18,19 @@ Notes:
   * If an object is used without a message, the default message {} applies.
   * You can apply several messages to the same method:
 Being a Forth programmer you might prefer to use @ and !. Just add them (already done...)
-{{{
+
      @         {push $obj}
      !         {set obj [pop]}
-}}}
 
-==Variable==
+
+###Variable#
 Messages: _get @ set ! incr decr add print_
-{{{
+```
 Example: 55 variable var
 Use:     var 5 + .     5 var add     var print     var incr     77 var set    var @ 20 * var !
-}}}
+```
 
-==Array==
+###Array#
 Messages: _get set incr add print names_
 
 {{{
