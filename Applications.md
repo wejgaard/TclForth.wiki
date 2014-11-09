@@ -4,7 +4,7 @@ Add your source files to the source directory and adapt the load file load.tcl
 
 For distribution store the full source in [starpacks] (http://wiki.tcl.tk/3663).
 
-### Source Files ###
+#### Source Files ###
 
 Usually a starpack contains every part of the application including the source files. In TclForth the source files are handled externally, as they also serve as system documentation. And let you modify the TclForth system without the hassle of unpacking and repacking the Starpack. Simply restart TclForth.
 
