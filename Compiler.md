@@ -1,4 +1,4 @@
-Every word compiles itself. This is equivalent to the Tcl way of passing control to the commands. The compiler/interpreter takes the next word from the source and passes control to the word.
+Every word compiles itself. This is equivalent to the Tcl way of passing control to commands. The compiler/interpreter parses the next word from the source and passes control to the word.
 
 ### proc, Code, Colon (:) ###
 
