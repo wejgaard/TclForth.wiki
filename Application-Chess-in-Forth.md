@@ -1,5 +1,4 @@
-
-This listing is provided as an example of a TclForth program -- specifically for comparison with the original version [http://wiki.tcl.tk/4070 Chess in Tcl]. Note the absence of block markers, statement delimiters and command substitutions.
+This listing is provided as an example of a TclForth program -- specifically for comparison with the original version [Chess in Tcl](http://wiki.tcl.tk/4070) . Note the absence of block markers, statement delimiters and command substitutions.
 
 ```
 
