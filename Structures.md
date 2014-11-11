@@ -1,7 +1,4 @@
-Es sind standard Forth structuren plus solche von Tcl dankbar übernommen. <br>
-Die Strukturen funktionieren auch auf der command line, müssen nicht in ein Wort compiliert werden.<br>
-TF hat keinen Unterschied ziwschen Compile State und Interpret State. Es wird immer compiliert, interpret is compile&execute
-
+TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. The structures also work on the command line in the Forth console, contrary to classical Forth. TclForth always compiles, interpret is compile&execute. (more=>backgroundinfo)
 
 ###Flow Control###
 
