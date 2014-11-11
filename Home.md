@@ -1,1 +1,7 @@
-Welcome to the tclforth wiki!
+Applications
+Datatypes (Objecttypes)
+Stack
+Words
+Compiler
+
+
