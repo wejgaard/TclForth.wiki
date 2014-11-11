@@ -2,12 +2,11 @@
 * [Tour](./Tour) 
 * [Stack](./Stack)
 * Words Dictionary
-* Compiler Wordtypes Datatypes Structures
+* [Compiler](./Compiler) Wordtypes Datatypes Structures
 * [Words](./Words)
-* Datatypes (Objecttypes)
-* Structures
-* Postfix
-* Scopes 
-* Applications
-* Application Chess Rules
-
+* Datatypes ([Objecttypes](./Objecttypes))
+* [Structures](./Structures)
+* [Postfix](./Postfix)
+* [Scopes](./Scopes)
+* [Applications](./Applications)
+* Application Chess Rules 
