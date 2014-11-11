@@ -1,11 +1,18 @@
 * [Introduction](./Introduction) 
+
+Why Tcl
+
 * [Tour](./Tour) 
-* [Stack](./Stack)
 * Words Dictionary
+
 * [Compiler](./Compiler) Wordtypes Datatypes Structures
-* [Words](./Words)
-* Datatypes ([Objecttypes](./Objecttypes))
-* [Structures](./Structures)
+* [Stack](./Stack)
+    * [Words](./Words)
+    * Datatypes ([Objecttypes](./Objecttypes))
+    * [Structures](./Structures)
+
+Why Forth
+
 * [Postfix](./Postfix)
 * [Scopes](./Scopes)
 * [Applications](./Applications)
