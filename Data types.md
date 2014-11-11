@@ -1,6 +1,6 @@
 TclForth provides the data types of Tcl packed as objecttypes. An objecttypes has private data and access methods. The methods are activated by separate messages, ...
 
-Example: The objecttype 'variable' is implemented as an associative array 'variable' wherein the names are messages and the values are the methods of this objecttype.
+Example: The objecttype 'variable' is implemented as an associative array 'variable' wherein the names are messages and the values are the methods (execution scripts) of this objecttype.
 
 ```
 objecttype variable
