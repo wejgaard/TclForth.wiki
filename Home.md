@@ -1,14 +1,13 @@
 * [Introduction](./Introduction) 
-* Tour
-* Stack
+* [Tour](./Tour) 
+* [Stack](./Stack)
 * Words Dictionary
 * Compiler Wordtypes Datatypes Structures
-* Wordtypes
+* [Words](./Words)
 * Datatypes (Objecttypes)
 * Structures
 * Postfix
 * Scopes 
 * Applications
 * Application Chess Rules
-
 
