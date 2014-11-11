@@ -1,4 +1,4 @@
-The data elements of TclForth are created as objecttypes using a simple effective object mechanism. Objecttypes have private data and access methods that are activated by messages. 
+The data elements of TclForth are created as objecttypes with private data and access methods that are activated by messages. 
 
 Example: The objecttype 'variable' is implemented as an associative array 'variable' wherein the names are messages and the values are the methods of this objecttype.
 
