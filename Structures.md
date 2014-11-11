@@ -1,6 +1,5 @@
-Es sind standard Forth structuren plus solche von Tcl dankbar übernommen.
-
-Die Strukturen funktionieren auch auf der command line, müssen nicht in ein Wort compiliert werden.
+Es sind standard Forth structuren plus solche von Tcl dankbar übernommen. <br>
+Die Strukturen funktionieren auch auf der command line, müssen nicht in ein Wort compiliert werden.<br>
 TF hat keinen Unterschied ziwschen Compile State und Interpret State. Es wird immer compiliert, interpret is compile&execute
 
 
