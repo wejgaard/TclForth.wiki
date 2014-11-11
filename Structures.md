@@ -53,7 +53,8 @@ TF hat keinen Unterschied ziwschen Compile State und Interpret State. Es wird im
 
 ####foreach#
 
-Use:  {data} {args} foreach ... repeat - args are locals defined in the stack diagram of the word
+Use:  {data} {args} foreach ... repeat <br>
+args are locals defined in the stack diagram of the word
 
     : do-foreach  { list | x -- }  list {x} foreach x x * . repeat  ;
 
