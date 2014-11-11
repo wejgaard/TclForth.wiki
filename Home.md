@@ -1,4 +1,4 @@
-* Introduction
+* [Introduction](./Introduction) 
 * Tour
 * Stack
 * Words Dictionary
