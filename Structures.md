@@ -48,8 +48,7 @@
 
 ####foreach#
 
-Use:  {data} {args} foreach ... repeat
-args are locals defined in the stack diagram of the word
+Use:  {data} {args} foreach ... repeat - args are locals defined in the stack diagram of the word
 
     : do-foreach  { list | x -- }  list {x} foreach x x * . repeat  ;
 
