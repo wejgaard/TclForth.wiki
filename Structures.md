@@ -1,4 +1,4 @@
-TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. The structures also work on the command line in the Forth console, contrary to classical Forth. TclForth always compiles, interpret is compile&execute. (more=>backgroundinfo)
+TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. The structures also work on the command line in the Forth console, contrary to classical Forth. TclForth always compiles, interpret is compile&execute. (more=>...)
 
 ###Flow Control###
 
