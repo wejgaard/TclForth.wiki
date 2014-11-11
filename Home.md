@@ -8,7 +8,7 @@ Why Tcl
 * [Compiler](./Compiler) Wordtypes Datatypes Structures
 * [Stack](./Stack)
     * [Words](./Words)
-    * Datatypes ([Objecttypes](./Objecttypes))
+    * [Data types](./Data-types))
     * [Structures](./Structures)
 
 Why Forth
