@@ -1,5 +1,10 @@
 TclForth provides the following data types. Implemented as [objecttypes](./Objecttypes). 
 
+ok> objecttype constant instance {set obj [pop]} {} {push $obj}
+ok> 88 constant cc
+ok> cc .
+88 ok> 
+
 ###Variable###
 Methods: _get @ set ! incr decr add print_
 ```
