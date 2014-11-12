@@ -35,14 +35,14 @@ Example: {} array A
 Use:     11 1 A set    22 2 A set    1 A 2 A +  ( -- 33 )
 ```
 
-###String###
+###string###
 Methods: _get set index length tolower append print
 ```
 Example:  "a little message " string S
 Use:      "for you" S append    S print
 ```
 
-###List###
+###list###
 Messages: _index @ put set ! getlist get setlist append push pop length clear revert sort join print search last
 ```
 Example:  {11 22 33} list L
@@ -53,7 +53,7 @@ Use:      1 L index   ( -- 22 )    1 L get  ( -- 22 )       1 L   ( -- 22 )
           L pop   ( -- {11 22 33} 888 )
 ```
 
-###File###
+###file###
 Methods: _handle open-w open-r close put get eof_
 ```
 Example:  " source.tcl" file sfile
