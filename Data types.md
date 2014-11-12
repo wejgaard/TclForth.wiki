@@ -1,12 +1,12 @@
 TclForth provides the following data types. Implemented as [objecttypes](./Objecttypes). 
 
 
-###Constant#
+###constant#
     ok> 88 constant cc
     ok> cc .
     88 ok> 
 
-###Variable###
+###variable###
 ```
 ok> 33 variable v
 ok> v .
@@ -27,7 +27,7 @@ ok>
 ```
 
 
-###Array###
+###array###
 Methods: _get set incr add print names_
 
 ```
