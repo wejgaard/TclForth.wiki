@@ -1,16 +1,31 @@
 TclForth provides the following data types. Implemented as [objecttypes](./Objecttypes). 
 
-ok> objecttype constant instance {set obj [pop]} {} {push $obj}
-ok> 88 constant cc
-ok> cc .
-88 ok> 
+
+###Constant#
+    ok> 88 constant cc
+    ok> cc .
+    88 ok> 
 
 ###Variable###
-Methods: _get @ set ! incr decr add print_
 ```
-Example: 55 variable var
-Use:     var 5 + .     5 var add     var print     var incr     77 var set    var @ 20 * var !
+ok> 33 variable v
+ok> v .
+33 ok> v @ .
+33 ok> : v. {} v . ;
+33 ok> 55 v !  v.
+55 ok> v incr  v.
+56 ok> v decr  v.
+55 ok> 5 v add  v.
+60 ok>
+ok> v get 20 * v set  v.
+1200 ok> 
+ok> 33 v !   v.   44 v set   v.
+33 44 ok>
+ok> v .  v @ .  v get .
+44 44 44 ok> 
+ok> 
 ```
+
 
 ###Array###
 Methods: _get set incr add print names_
