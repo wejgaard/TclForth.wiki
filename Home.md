@@ -1,18 +1,18 @@
+###Guide#
 * [Introduction](./Introduction) 
 * [Tour](./Tour) 
-* Words Dictionary
+* [Words](./Words) 
 * [Stack](./Stack)
-* [Scopes](./Scopes)
 * [Compiler](./Compiler) 
     * [Word types](./Words)
     * [Data types](./Data-types)
     * [Structures](./Structures)
+    * [Scopes](./Scopes)
 * [Applications](./Applications)
 * [Demo: Chess Rules](./Chess) 
 
-Implementation Notes
+###Implementation Notes#
 * [Why Tcl]
 * [Why Forth]
     * [Postfix](./Postfix)
 * [Objecttypes](./objectypes)
-
