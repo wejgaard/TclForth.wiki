@@ -1,4 +1,4 @@
-The TclForth compiler handles the following types of words.
+The TclForth compiler handles the following defining words.
 
 ### proc ###
 
