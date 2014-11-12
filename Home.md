@@ -1,19 +1,18 @@
 * [Introduction](./Introduction) 
-
-Why Tcl
-
 * [Tour](./Tour) 
 * Words Dictionary
-
-* [Compiler](./Compiler) Wordtypes Datatypes Structures
 * [Stack](./Stack)
-    * [Words](./Words)
+* [Scopes](./Scopes)
+* [Compiler](./Compiler) 
+    * [Word types](./Words)
     * [Data types](./Data-types)
     * [Structures](./Structures)
-
-Why Forth
-
-* [Postfix](./Postfix)
-* [Scopes](./Scopes)
 * [Applications](./Applications)
-* Application Chess Rules 
+* [Demo: Chess Rules](./Chess) 
+
+Implementation Notes
+* [Why Tcl]
+* [Why Forth]
+    * [Postfix](./Postfix)
+* [Objecttypes](./objectypes)
+
