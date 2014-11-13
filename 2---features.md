@@ -8,9 +8,18 @@ TclForth and its application work in all desktops operating systems, Windows, OS
 
 Ideal Forth for desktop programming
 
-intrinsic data types array, string, list. 
+intrinsic data types array, string, list. Implementes as objecttypes with a wide range of methods.
 
 intrinsic local variables
 
 multiplatform graphics toolkit Tk
+
+
+
+
+
+
+
+
+
 
