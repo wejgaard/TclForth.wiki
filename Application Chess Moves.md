@@ -1,4 +1,4 @@
-A TclForth app for praticing chess moves. - The program is adapted from [Chess in Tcl](http://wiki.tcl.tk/4070).
+A TclForth app for praticing chess moves. - A Forth version of [Chess in Tcl](http://wiki.tcl.tk/4070).
 
 ```
 
