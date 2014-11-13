@@ -2,10 +2,10 @@
 
 ###Source files#
 
-forth.fth - Forth system words
-tk.fth - graphics words
-console.fth - definition of the Forth console, example of GUI programming with TF
-chess.fth - demo app chess board
+* forth.fth - Forth system words
+* tk.fth - graphics words
+* console.fth - definition of the Forth console, example of GUI programming with TF
+* chess.fth - demo app chess board
 
 ###Wiki#
 
