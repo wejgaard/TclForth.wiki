@@ -1,5 +1,9 @@
 TclForth itself is a model of an application system.
 
+* console.fth - definition of the Forth console, example of GUI programming with TF
+* chess.fth - demo app chess board
+
+
 Add your source files to the source directory and adapt the load file load.tcl
 
 For distribution store the full source in [starpacks] (http://wiki.tcl.tk/3663).
