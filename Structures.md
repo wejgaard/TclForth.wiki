@@ -55,7 +55,7 @@ args are locals defined in the stack diagram of the word
 
     : do-foreach  { list | x -- }  list {x} foreach x x * . repeat  ;
 
-    {11 22 33} do-foreach
+Test: {11 22 33} do-foreach
 
 For immediate use provide x as a global variable
 
@@ -67,7 +67,7 @@ For immediate use provide x as a global variable
     : count  { start limit -- }  
       begin start incr start dup . limit > if exit then again ;
 
-    0 99 count
+Test: 0 99 count
 
 
 
