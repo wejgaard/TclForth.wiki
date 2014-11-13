@@ -35,7 +35,7 @@ TclForth provides the classic Forth structures as well as useful constructs cour
 
     0 variable sum  101 0 do  I sum add  loop  sum .
 
-    3 0 do 13 10 do 103 100 do  I . J . K . space  loop loop loop  
+    2 0 do 12 10 do 102 100 do  I . J . K . cr loop loop loop  
 
 
 ####leave#
