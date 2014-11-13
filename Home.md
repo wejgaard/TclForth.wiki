@@ -9,7 +9,7 @@
     * [Structures](./Structures)
     * [Scopes](./Scopes)
 * [Applications](./Applications)
-* [Demo: Chess Rules](./Chess) 
+* [Demo: Chess Moves](./Chess-in-Forth) 
 
 ###Implementation Notes#
 * [Why Tcl]
