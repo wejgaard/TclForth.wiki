@@ -1,9 +1,5 @@
 
-Forth passes arguments and results on a parameter stack.
-
-The stack is often used for intermediate storage of values and Forth provides a range of words for manipulating it: DUP SWAP OVER ROT DROP and others. This can make Forth programs difficult to read.
-
-TclForth provides the stack mainly for passing parameters. The parameters are converted to local variables.
+Forth passes arguments and results on a parameter stack. The stack is often used for intermediate storage of values and Forth provides a range of words for manipulating it: DUP SWAP OVER ROT DROP and others. This can make Forth programs difficult to read. TclForth provides the stack mainly for passing parameters. The parameters are converted to local variables.
 
 ####  Notation ###
 
