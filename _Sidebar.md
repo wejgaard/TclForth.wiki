@@ -16,3 +16,4 @@
 * [Why Forth]
     * [Postfix](./Postfix)
 * [Objecttypes](./objectypes)
+* Link zu TclWiki
