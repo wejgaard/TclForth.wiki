@@ -1,21 +1,24 @@
-TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. The structures also work on the command line in the Forth console, contrary to classical Forth. TclForth always compiles, interpret is compile&execute. (more=>...)
+#Structures#
 
-###Flow Control###
+TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. Copy and paste the examples to the Forth console. 
+
+##Flow Control##
 
 ####if else then#
 
     : test { n -- }   n 0= if "is 0" else "not 0" then . ;
 
 
-####case of endof endcase#
+####case of endof default endcase#
 
     : test { item -- }    
-     item case 
-     77 of "is77" endof   
-     abc of "isabc" endof  
-     endcase . ;
+        item case 
+           77 of "is77" endof   
+           abc of "isabc" endof 
+           default of "none" endof 
+        endcase . ;
 
-###Conditional Loops#
+##Conditional Loops#
 
 ####begin again break#
 
@@ -28,19 +31,21 @@ TclForth provides the classic Forth structures as well as useful constructs cour
 ####begin while repeat#
 
     : test  { n -- }  begin n 10 < while  n incr  n . repeat  ;
+    
+    
 
-###Counted Loops#
+##Counted Loops#
 
 ####do loop I J K#
 
-    0 variable sum  101 0 do  I sum add  loop  sum .
+    0 variable sum  101 1 do  I sum add  loop  sum .
 
     2 0 do 12 10 do 102 100 do  I . J . K . cr loop loop loop  
 
 
 ####leave#
 
-    0 variable sum  101 0 do  I sum add  I 10 > if leave then  loop  sum .
+    0 variable sum  100 0 do  I 10 > if leave then  I sum add  loop  sum .
 
 
 ####times#
@@ -50,12 +55,11 @@ TclForth provides the classic Forth structures as well as useful constructs cour
 
 ####foreach#
 
-Use:  {data} {args} foreach ... repeat <br>
-args are locals defined in the stack diagram of the word
+Use:  {data} {args} foreach ... repeat -- the args are locals defined in the stack diagram.
 
     : do-foreach  { list | x -- }  list {x} foreach x x * . repeat  ;
 
-Test:   {11 22 33} do-foreach
+	{11 22 33} do-foreach
 
 For immediate use provide x as a global variable
 
@@ -67,7 +71,7 @@ For immediate use provide x as a global variable
     : count  { start limit -- }  
       begin start .  start incr  start limit > if exit then again ;
 
-Test:   0 99 count
+	0 99 count
 
 
 
