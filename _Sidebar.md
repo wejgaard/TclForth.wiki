@@ -1,14 +1,14 @@
 * [Readme](../tclforth/readme.md)
  
 ###Introduction
-* [Console](console.md)
-* [Tour](Tour.md)
-* [Words](./words.md)
+* [Console](console)
+* [Tour](Tour)
+* [Words](./words)
 
 
 ###Programming
-* [Stack](./Stack.md)
-* [Word types](./Wordtypes.md)
+* [Stack](./Stack)
+* [Word types](./Wordtypes)
 * [Data types](./Datatypes.md)
 * [Structures](./Structures.md)
 * [Scopes](./Scopes.md)
