@@ -12,15 +12,15 @@
 * [Data types](Data Types)
 * [Structures](Structures)
 * [Scopes](Scopes)
-* [Tcl Literature](Literature)
+* [Tcl Literature](Tcl Literature)
 
 
 ###Implementation#
-* [Tcl&Forth](Tcl&Forth)
+* [Tcl&Forth](Tcl & Forth)
 * [Engine](Engine)
 * [Objecttypes](Objecttypes)
 * [Compiler](Compiler) 
-* [Applications]Applications)
+* [Applications](Applications)
 * [Chess Game](../blob/master/source/chess.fth) 
 
 ###Philosophy#
