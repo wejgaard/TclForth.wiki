@@ -21,7 +21,7 @@
 * [Objecttypes](Objecttypes)
 * [Compiler](Compiler) 
 * [Applications](./Applications)
-* [Chess Game](../blob/master/source/Chess.fth) 
+* [Chess Game](../blob/master/source/chess.fth) 
 
 ###Philosophy#
 * [Postfix](Postfix)
