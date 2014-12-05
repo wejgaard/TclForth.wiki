@@ -1,4 +1,4 @@
-###Guide#
+###Introduction#
 * [Forth Console](./Console)
 * [Tour](./Tour) 
 * [Words](./Words) 

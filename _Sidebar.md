@@ -1,29 +1,28 @@
-* [Readme](../tclforth/readme.md)
+* [Readme](../tclforth/Readme)
  
-###Introduction
-* [Console](console)
-* [Tour](Tour)
-* [Words](./words)
+###Introduction#
+* [Forth Console](./Console)
+* [Tour](./Tour) 
+* [Words](./Words) 
+* [Stack](./Stack)
+
+ 
+###Programming#
+* [Word types](./Words)
+* [Data types](./Data-types)
+* [Structures](./Structures)
+* [Scopes](./Scopes)
+* [Tcl Literature](./Literature)
 
 
-###Programming
-* [Stack](../Tclforth/Stack.md)
-* [Word types](./Wordtypes)
-* [Data types](./Datatypes.md)
-* [Structures](./Structures.md)
-* [Scopes](./Scopes.md)
-* [Applications](./Applications.md)
-* [Chess Game](./chess.md)
+###Implementation#
+* [Tcl&Forth](./tcl&forth)
+* [Engine](./Implementation)
+* [Objecttypes](./objectypes)
+* [Compiler](./Compiler) 
+* [Applications](./Applications)
+* [Chess Game](./Application-Chess-in-Forth) 
 
-###Implementation/Internals#
-* [Implementation](./implementation.md)  
-* [Objecttypes](./objecttypes.md)
-* [Compiler](./Compiler.md) 
-* [Tcl Literature](literature.md)
-
-
-###Philosophy
-* [Postfix](./Postfix.md)
-* [Why Tcl](./tcl.md)
-* [Why Forth](./forth.md)
+###Philosophy#
+* [Postfix](./Postfix)
 
