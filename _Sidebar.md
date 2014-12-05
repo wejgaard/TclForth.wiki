@@ -8,8 +8,8 @@
 
  
 ###Programming#
-* [Word types](./Words)
-* [Data types](./Datatypes)
+* [Word types](./Word Types)
+* [Data types](./Data Types)
 * [Structures](./Structures)
 * [Scopes](./Scopes)
 * [Tcl Literature](./Literature)

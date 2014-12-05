@@ -1,4 +1,4 @@
-The source files of TclForth also serve as documentation of the system. You have everything available: name, use and definition. Have a look.
+The source files of TclForth serve as documentation of the system. You have everything available: name, use and definition. Have a look.
 
 
 ####System Words#

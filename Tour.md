@@ -1,6 +1,7 @@
 
-A first view on the console and the command line. TclForth changes the standard Forth command line a little.
+A first view on the console and the command line. - TclForth changes the standard Forth command line just a little:
 
+----
 
 Strings need no space after the first "
 
