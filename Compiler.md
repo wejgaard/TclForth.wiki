@@ -1,5 +1,3 @@
-#Compiler#
-
 Every TclForth word compiles itself. The TclForth interpreter parses the word from the source and passes control to the word.
 
 This is similar to Tcl where the interpreter passes control to the commands. However, Tcl commands need the interpreter again to fetch their arguments from the input stream. TclForth words find their arguments ready to use on the parameter stack.

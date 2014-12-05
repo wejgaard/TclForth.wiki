@@ -7,20 +7,19 @@
  
 ###Programming#
 * [Word types](./Words)
-* [Data types](./Data-types)
+* [Data types](./Datatypes)
 * [Structures](./Structures)
 * [Scopes](./Scopes)
 * [Tcl Literature](./Literature)
 
 
 ###Implementation#
-* [Tcl&Forth](./tcl&forth)
-* [Engine](./Implementation)
-* [Objecttypes](./objectypes)
-* [Compiler](./Compiler) 
+* [Tcl&Forth](Tcl&Forth)
+* [Engine](Implementation)
+* [Objecttypes](Objecttypes)
+* [Compiler](Compiler) 
 * [Applications](./Applications)
-* [Chess Game](./Application-Chess-in-Forth) 
+* [Chess Game](../blob/master/source/chess.fth) 
 
 ###Philosophy#
-* [Postfix](./Postfix)
-
+* [Postfix](Postfix)

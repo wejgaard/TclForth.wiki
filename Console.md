@@ -1,6 +1,3 @@
-#TclForth Console
-
-
 
 ###Command Line
 
