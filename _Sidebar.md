@@ -1,4 +1,4 @@
-* [Readme](./blob/master/README.md)
+* [Readme](../blob/master/README.md)
  
 ###Introduction#
 * [Forth Console](./Console)
@@ -21,7 +21,7 @@
 * [Objecttypes](Objecttypes)
 * [Compiler](Compiler) 
 * [Applications](./Applications)
-* [Chess Game](./blob/master/source/Chess.fth) 
+* [Chess Game](../blob/master/source/Chess.fth) 
 
 ###Philosophy#
 * [Postfix](Postfix)
