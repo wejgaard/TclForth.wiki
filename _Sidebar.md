@@ -1,4 +1,4 @@
-* [Readme](../tclforth/Readme)
+* [Readme](./blob/master/README.md)
  
 ###Introduction#
 * [Forth Console](./Console)
@@ -9,20 +9,20 @@
  
 ###Programming#
 * [Word types](./Words)
-* [Data types](./Data-types)
+* [Data types](./Datatypes)
 * [Structures](./Structures)
 * [Scopes](./Scopes)
 * [Tcl Literature](./Literature)
 
 
 ###Implementation#
-* [Tcl&Forth](./tcl&forth)
-* [Engine](./Implementation)
-* [Objecttypes](./objectypes)
-* [Compiler](./Compiler) 
+* [Tcl&Forth](Tcl&forth)
+* [Engine](Implementation)
+* [Objecttypes](Objecttypes)
+* [Compiler](Compiler) 
 * [Applications](./Applications)
-* [Chess Game](./Application-Chess-in-Forth) 
+* [Chess Game](./blob/master/source/Chess.fth) 
 
 ###Philosophy#
-* [Postfix](./Postfix)
+* [Postfix](Postfix)
 
