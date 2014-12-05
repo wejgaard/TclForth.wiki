@@ -1,10 +1,8 @@
-#Stack#
-
 Forth passes arguments and results on a parameter stack. The stack is often used for intermediate storage of values and calculations. This can make Forth programs difficult to read. 
 
 TclForth provides the stack mainly for passing parameters. The parameters are converted to local variables.
 
-##  Notation ###
+####  Notation ###
 
 The stack notation has the general form ```{ in | local -- out }``` with zero or more input, local and output parameters. All parameters are handled as local variables in the body of the word.
 
@@ -20,7 +18,7 @@ Loc1 and loc2 represent further locals that are used in the word. They are set t
 
 The out locals are defined but not initialized. They are meant to be set by the word. At the end of the word, the out values are pushed on the stack. Forth words can leave more than one result.
 
-## Implementation ###
+#### Implementation ###
 
 The compiler adds two stubs of code. For the example above: In front of the words' body it inserts:
 
@@ -34,6 +32,6 @@ At the end it appends:
     push $out
 ```
 
-### Leaving results without setting a result variable ###
+#### Leaving results without setting a result variable ###
 
 If you exit a word with the command *return* the stack remains in its present state. This is handy if you have several return values  in a case statement. (e.g. see the word valid? in the [chess game](https://github.com/wolfwejgaard/tclforth/blob/master/source/chess.fth))

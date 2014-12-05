@@ -8,7 +8,7 @@ Add your source files to the source directory and adapt the load file tfmain.tcl
 
 For distribution store the full source in [starpacks] (http://wiki.tcl.tk/3663).
 
-### Source Files ##
+#### Source Files ##
 
 Usually a starpack contains every part of the application including the source files. In TclForth the source files are handled externally, as they also serve as system documentation. And let us update the TclForth system without the hassle of unpacking and repacking the starpacks. 
 
@@ -21,10 +21,10 @@ Usually a starpack contains every part of the application including the source f
 | tfmain.tcl   | The load file for TclForth |
 | chess.fth    | A TclForth example application |
 
-### TclForth Starpack #
+#### TclForth Starpack #
 
 .. in the works ..
 
-### Application Starpack #
+#### Application Starpack #
 
 .. in the works ..

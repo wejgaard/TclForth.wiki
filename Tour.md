@@ -1,6 +1,4 @@
 
-#Introductory Tour#
-
 A first view on the console and the command line. TclForth changes the standard Forth command line a little.
 
 

@@ -1,5 +1,3 @@
-#Literature#
-
 
 ####Books###
 Brent B. Welch and Jeffrey Hobbs, Practical Programming in Tcl and Tk, 4. edition, Prentice Hall, 2003 --

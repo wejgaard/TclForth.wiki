@@ -1,9 +1,8 @@
-#Structures#
 
 TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. 
 
 
-##Flow Control##
+###Flow Control##
 
 ####if else then#
 
@@ -19,7 +18,7 @@ TclForth provides the classic Forth structures as well as useful constructs cour
            default of "none" endof 
         endcase . ;
 
-##Conditional Loops#
+###Conditional Loops#
 
 ####begin again break#
 
@@ -35,7 +34,7 @@ TclForth provides the classic Forth structures as well as useful constructs cour
     
     
 
-##Counted Loops#
+###Counted Loops#
 
 ####do loop I J K#
 

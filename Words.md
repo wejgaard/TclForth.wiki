@@ -1,23 +1,21 @@
-#TclForth Words#
-
 The source files of TclForth also serve as documentation of the system. You have everything available: name, use and definition. Have a look.
 
 
-###System Words#
+####System Words#
 
 * [forth.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/forth.fth) - Forth system words
 
 * [tk.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/tk.fth) - graphics words
 
 
-###Example Applications#
+####Example Applications#
 
 * [console.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/console.fth) - The Forth console
 
 * [chess.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/chess.fth) - A chess game
 
 
-###Dictionary###
+####Dictionary###
 
 For a quick overview, these are the loaded words in Version 0.55:
 

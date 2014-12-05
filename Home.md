@@ -1,11 +1,11 @@
-###Introduction#
+####Introduction#
 * [Forth Console](./Console)
 * [Tour](./Tour) 
 * [Words](./Words) 
 * [Stack](./Stack)
 
  
-###Programming#
+####Programming#
 * [Word types](./Words)
 * [Data types](./Datatypes)
 * [Structures](./Structures)
@@ -13,7 +13,7 @@
 * [Tcl Literature](./Literature)
 
 
-###Implementation#
+####Implementation#
 * [Tcl&Forth](Tcl&Forth)
 * [Engine](Implementation)
 * [Objecttypes](Objecttypes)
@@ -21,5 +21,5 @@
 * [Applications](./Applications)
 * [Chess Game](../blob/master/source/chess.fth) 
 
-###Philosophy#
+####Philosophy#
 * [Postfix](Postfix)

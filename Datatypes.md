@@ -1,9 +1,8 @@
 
-
 Each data type has a private set of commands. (see [objecttypes](./Objecttypes)). If used without a command the data element delivers its value.
 
 
-###constant#
+####constant#
 Definition: *number* constant *name*
 
 ```
@@ -12,7 +11,7 @@ ok> cc .
 88 ok> 
 ````
 
-###variable#
+####variable#
 
 Definition: *number* variable *name* <br>
 Commands: set add incr decr @ !
@@ -22,7 +21,7 @@ ok> 33 variable Vok> V .33 ok> ok> 44 V set  V .44 ok> V incr  V .45 ok> V 
 ok> \ and also:ok> 77 V !  V @ .77 ok> 
 ```
 
-###array###
+####array###
 
 Tcl provides associative arrays as collections of elements. Each element is a variable with a name and value. The element names may be arbitrary strings that are stored in a hash table. The values are any data type.
 
@@ -32,7 +31,7 @@ Commands: set incr add print names
 ```
 ok> {1 11 2 22} array Aok> 1 A 2 A + . cr33 ok> "Hello Bob" "Bob" A !ok> A names . cr1 2 Bob ok> "Bob" A . crHello Bob ok> 7 "seven" A !ok> A names . crseven 1 2 Bob ok> 1 A "seven" A * . cr77 ok> ```
 
-###string#
+####string#
 
 Definition: *text* string *name*<br>
 Commands: set index length tolower append print hexdump first 
@@ -42,7 +41,7 @@ ok> "A Message" string Sok> " for You" S append  S printA Message for Youok> 
 ```
 Tcl provides 16 more string commands. Add what you need to the  [objecttype](./Objecttypes).
 
-###list#
+####list#
 
 Definition: *{list}* list *name*<br>
 Commands: index set ! getlist setlist append push pop length clear revert sort join print search last
@@ -52,7 +51,7 @@ ok> {11 22 33} list Lok> 0 L .11 ok> 44 0 L !  L print{44 22 33}ok> 55 L app
 
 ```
 
-###file#
+####file#
 Definition: *filename* file *handle*<br>
 Commands: open open-w close put get eof
 

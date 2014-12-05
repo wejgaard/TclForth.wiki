@@ -1,7 +1,5 @@
-#Objecttypes#
-
  
-### Tcl Variables and Commands#
+####Tcl Variables and Commands#
 Tcl has a rich set of data types. There are all common variations of numbers. And strings, lists, arrays, and dicts (dictionaries). The Tcl data are handled as arguments to a command. The data type is specific to the command, but the data elements are all variables. The command checks if the contents of the variable conforms to the type of the command.  
 
 There are two classes of commands. E.g.:
@@ -11,7 +9,7 @@ There are two classes of commands. E.g.:
 
 String commands are subcommands to a general command string, list commands are general.
 
-###TclForth Objecttypes#
+####TclForth Objecttypes#
 
 TclForth provides a uniform way to handle the Tcl data types as objects that respond to private methods. TclForth objecttypes are static classes that create instances and apply methods.
 
@@ -20,7 +18,7 @@ TclForth provides a uniform way to handle the Tcl data types as objects that res
 
 The objecttypes are implemented as associative arrays. The names are the commands (messages) and the values are execution scripts (methods) of an object.
 
-### Example: Variable#
+#### Example: Variable#
 
 ```
 objecttype variable
@@ -33,7 +31,7 @@ objecttype variable
      ....
 ```
 
-###Comments#
+####Comments#
 
 * The *instance* method is used when an object is created, it defines the instance data.
 * If an object is used without a message, the default message {} applies.
@@ -44,9 +42,9 @@ Being a Forth programmer you might prefer to use @ and !.
 
 
 
-###Custom Objecttype File#
+####Custom Objecttype File#
 
-With a little knowledge of the native Tcl you can easily create your own types. Like this:
+With a little knowledge of the native Tcl you can create your own types. Like this:
 
 ```
 Objecttype file  
