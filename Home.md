@@ -1,18 +1,26 @@
 ###Guide#
-* [Introduction](./Introduction) 
+* [Forth Console](./Console)
 * [Tour](./Tour) 
 * [Words](./Words) 
 * [Stack](./Stack)
-* [Compiler](./Compiler) 
-    * [Word types](./Words)
-    * [Data types](./Data-types)
-    * [Structures](./Structures)
-    * [Scopes](./Scopes)
-* [Applications](./Applications)
-* [Demo: Chess Moves](./Application-Chess-in-Forth) 
 
-###Implementation Notes#
-* [Why Tcl]
-* [Why Forth]
-    * [Postfix](./Postfix)
+ 
+###Programming#
+* [Word types](./Words)
+* [Data types](./Data-types)
+* [Structures](./Structures)
+* [Scopes](./Scopes)
+* [Tcl Literature](./Literature)
+
+
+###Implementation#
+* [Tcl&Forth](./tcl&forth)
+* [Engine](./Implementation)
 * [Objecttypes](./objectypes)
+* [Compiler](./Compiler) 
+* [Applications](./Applications)
+* [Chess Game](./Application-Chess-in-Forth) 
+
+###Philosophy#
+* [Postfix](./Postfix)
+

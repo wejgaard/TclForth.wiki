@@ -3,7 +3,7 @@
 
 ##Global Words#
 
-The Tclforth words live in a global namespace. Each word has a unique name. This is the simple Forth solution. It gets rid of a lot of complications. However, you can easily create namespaces in the application. Tcl provides a comprehensive namespace facility, that you can add to TclForth.
+The Tclforth words live in a global namespace. Each word has a unique name. This is the simple Forth solution. However, you can create namespaces in the application. Tcl provides a comprehensive namespace facility, that you can add to your TclForth.
 
 
 ##Global Variables#

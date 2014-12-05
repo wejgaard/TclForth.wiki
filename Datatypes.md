@@ -1,6 +1,6 @@
 #Data Types#
 
-Each data type has a private set of commands. (see [objecttypes](./Objecttypes.md)). If used without an command the data element delivers its value.
+Each data type has a private set of commands. (see [objecttypes](./Objecttypes)). If used without a command the data element delivers its value.
 
 
 ##constant#
@@ -19,12 +19,12 @@ Commands: set add incr decr @ !
 
 ```
 ok> 33 variable Vok> V .33 ok> ok> 44 V set  V .44 ok> V incr  V .45 ok> V decr  V .44 ok> 7 V add  V .51 ok> 
-ok> \ but also:ok> 77 V !  V @ .77 ok> 
+ok> \ and also:ok> 77 V !  V @ .77 ok> 
 ```
 
 ##array###
 
-Tcl provides associative arrays as collections of elements. Each element is a variable with name and value. The element names may be arbitrary strings that are stored internally in a hash table. The values are any data type.
+Tcl provides associative arrays as collections of elements. Each element is a variable with a name and value. The element names may be arbitrary strings that are stored in a hash table. The values are any data type.
 
 Definition: {*name/value pairs*} array *name* <br>
 Commands: set incr add print names
@@ -34,13 +34,13 @@ ok> {1 11 2 22} array Aok> 1 A 2 A + . cr33 ok> "Hello Bob" "Bob" A !ok> A n
 
 ##string#
 
-Definition: *text* string *name*
+Definition: *text* string *name*<br>
 Commands: set index length tolower append print hexdump first 
 
 ```
 ok> "A Message" string Sok> " for You" S append  S printA Message for Youok> S tolower({a message for you}) ok> S set ok> S printa message for youok> "for" S first(10) ok> 
 ```
-Tcl provides 16 more string commands. Add what you need. That's Forth.
+Tcl provides 16 more string commands. Add what you need to the  [objecttype](./Objecttypes).
 
 ##list#
 

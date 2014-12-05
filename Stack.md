@@ -1,6 +1,8 @@
 #Stack#
 
-Forth passes arguments and results on a parameter stack. The stack is also used for intermediate storage of values and calculations. This can make Forth programs difficult to read. TclForth provides the stack mainly for passing parameters. The parameters are converted to local variables.
+Forth passes arguments and results on a parameter stack. The stack is often used for intermediate storage of values and calculations. This can make Forth programs difficult to read. 
+
+TclForth provides the stack mainly for passing parameters. The parameters are converted to local variables.
 
 ##  Notation ###
 
@@ -32,6 +34,6 @@ At the end it appends:
     push $out
 ```
 
-## Leaving results without setting a result variable ###
+### Leaving results without setting a result variable ###
 
 If you exit a word with the command *return* the stack remains in its present state. This is handy if you have several return values  in a case statement. (e.g. see the word valid? in the [chess game](https://github.com/wolfwejgaard/tclforth/blob/master/source/chess.fth))

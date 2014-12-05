@@ -1,6 +1,7 @@
 #Structures#
 
-TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. Copy and paste the examples to the Forth console. 
+TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. 
+
 
 ##Flow Control##
 
@@ -55,7 +56,8 @@ TclForth provides the classic Forth structures as well as useful constructs cour
 
 ####foreach#
 
-Use:  {data} {args} foreach ... repeat -- the args are locals defined in the stack diagram.
+Use:  {data} {args} foreach ... repeat <br>
+The args are locals defined in the stack diagram.
 
     : do-foreach  { list | x -- }  list {x} foreach x x * . repeat  ;
 

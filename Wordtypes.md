@@ -95,12 +95,16 @@ The Objecttypes replace CREATE ... DOES ...
 ## Tcl ###
 
 ```
-Tcl set x 0
+tcl set x 0
 ```
 
-The text after Tcl is passed unchanged to the Tcl interpreter.
+The text after tcl is passed unchanged to the Tcl interpreter.
 
 --
 
-Note: The defining words are case tolerant. You can also write code, compiler, objecttype, tcl.
+Note: The defining words are case tolerant. You can also write code, compiler, objecttype, Tcl. - 
 However, the defined word names are case sensitive.
+
+
+
+

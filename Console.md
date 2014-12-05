@@ -8,11 +8,11 @@ The command line displays the stack content in parentheses before the prompt "ok
 
 ###Code Window
 
-The command line is compiled to Tcl code and executed in the Tcl run time engine. To inspect the compiled code open the code window (-> Setup menu).
+The command line is compiled to Tcl code and executed in the Tcl run time engine. You can inspect the compiled code in the code window (-> Setup menu).
 
 ###Command History
 
-Recall command lines with the up- and down-arrows.
+Recall command lines with the up and down arrows.
 
 ###Shortcuts
 
