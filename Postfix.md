@@ -1,7 +1,7 @@
 
 The parameter stack implies postfix notation. Postfix follows from transferring parameters on a stack.
 
-####Operational###
+####Operational notation###
 
 Postfix notes how it is done, it is operational notation that describes how the operation is performed. Prefix and infix notation must be converted by the compiler for execution on the machine.  Infix feels familiar because we are trained in infix. However, we and the CPU evaluate the expression in postfix.
 

@@ -1,26 +1,26 @@
 * [Readme](../blob/master/README.md)
  
 ###Introduction#
-* [Forth Console](./Console)
-* [Tour](./Tour) 
-* [Words](./Words) 
-* [Stack](./Stack)
+* [Forth Console](Forth Console)
+* [Tour](Tour) 
+* [Words](Words) 
+* [Stack](Stack)
 
  
 ###Programming#
-* [Word types](./Word Types)
-* [Data types](./Data Types)
-* [Structures](./Structures)
-* [Scopes](./Scopes)
-* [Tcl Literature](./Literature)
+* [Word types](Word Types)
+* [Data types](Data Types)
+* [Structures](Structures)
+* [Scopes](Scopes)
+* [Tcl Literature](Literature)
 
 
 ###Implementation#
 * [Tcl&Forth](Tcl&Forth)
-* [Engine](Implementation)
+* [Engine](Engine)
 * [Objecttypes](Objecttypes)
 * [Compiler](Compiler) 
-* [Applications](./Applications)
+* [Applications]Applications)
 * [Chess Game](../blob/master/source/chess.fth) 
 
 ###Philosophy#
