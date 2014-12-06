@@ -13,9 +13,9 @@ proc push {p} {
 
 ####Code ###
 
-Code words interface Forth with Tcl, handle I/O, events, GUI, etc. They are the low level kernel words of the Forth system.
+Code words interface Forth with Tcl, handle I/O, events, GUI, etc. They are defined as Tcl procs without formal arguments. TclForth replaces the formal argument by a stack diagram. 
 
-The code words are Tcl procs without formal arguments. TclForth replaces the formal argument by a stack diagram. The compiler uses the diagram to add the appropriate [stack](./stack.md) handling. The stack arguments are converted to local variables in the proc.
+The compiler uses the diagram to add the appropriate [stack](./stack.md) handling. The stack arguments are converted to local variables in the proc.
 
 Example: The Forth word
 
@@ -33,9 +33,7 @@ proc int {} {
 
 ####Colon (:)##
 
-The Forth colon word is defined by other colon words.  
-
-Colon words are procs that call Forth procs. The execution engine of Tcl is the inner interpreter of Forth.
+Colon words are defined by other Forth code and colon words. They are converted to procs that call "Forth procs". The execution engine of Tcl is the inner interpreter of Forth.
 
 ```
 : <name> { -- } <Forth source> ;
