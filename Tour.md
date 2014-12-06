@@ -41,7 +41,8 @@ ok> 3 4 Grid
 ok>
 
 ```
-Say, you prefer to print the grid without trailing spaces: simply redefine the included word Star.
+Say, you prefer to print the grid without trailing spaces: simply redefine the word Star.
+
 ```
 ok> : Star {} "*" ascii emit ;
 ok> 3 4 Grid
@@ -53,6 +54,7 @@ ok> 3 4 Grid
 Tcl replaces code in a loaded word. The change is active also for all dependent words. - You can change a running TclForth program.
 
 TclForth makes good use of the variable substitutions in Tcl.
+
 ```
 ok> 33 variable V
 ok> "The value of V is $V" . cr
