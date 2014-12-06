@@ -41,7 +41,7 @@ ok> 3 4 Grid
 ok>
 
 ```
-Say, you prefer to print the grid without trailing spaces: simply redefine the word Star.
+Say, you prefer to print the grid without trailing spaces: simply redefine Star.
 
 ```
 ok> : Star {} "*" ascii emit ;
