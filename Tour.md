@@ -63,7 +63,7 @@ ok>
 Work on the GUI: Add a command to the help menu. 
 
 ```
-ok> : SayHello {} "Hello TclForth!" . cr ;ok> "Hello!" {SayHello} helpMenu addcommand
+ok> : SayHello {} "Hello TclForth!" . cr ;ok> "Hello!" {SayHello} hMenu addcommand
 ```
 And try it.
 

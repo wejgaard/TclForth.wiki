@@ -5,7 +5,7 @@ The source files of TclForth serve as documentation of the system. You have ever
 
 * [forth.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/forth.fth) - Forth system words
 
-* [tk.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/tk.fth) - graphics words
+* [tk.fth](https://github.com/wolfwejgaard/tclforth/blob/master/source/tk.fth) - Graphics words
 
 
 ####Example Applications#
