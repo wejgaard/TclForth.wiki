@@ -60,8 +60,8 @@ Objecttype file
 ```
 
 ```
-Example:  " source.tcl" file sfile
-Use:      sfile open-r
+Example:  "forth.fth" file sfile
+Use:      sfile open
           begin sfile get .cr
                 sfile eof
           until
