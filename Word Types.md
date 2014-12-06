@@ -80,7 +80,7 @@ The compiler words define action in the host and are written in Tcl code.
 
 #### Objecttype ###
 
-TclForth handles data as Objecttypes.
+TclForth handles data as [Objecttypes](Objecttypes).
 
 ```
 Objecttype <name>  <array of messages and methods>
