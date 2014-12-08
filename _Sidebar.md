@@ -1,6 +1,7 @@
 * [Readme](../blob/master/README.md)
  
 ####Introduction#
+* [Tcl&Forth](Tcl & Forth)
 * [Forth Console](Forth Console)
 * [Tour](Tour) 
 * [Words](Words) 
@@ -16,7 +17,6 @@
 
 
 ####Implementation#
-* [Tcl&Forth](Tcl & Forth)
 * [Engine](Engine)
 * [Objecttypes](Objecttypes)
 * [Compiler](Compiler) 
