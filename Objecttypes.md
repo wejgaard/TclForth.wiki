@@ -38,7 +38,7 @@ objecttype variable
 * You can apply several messages to the same method:
 Being a Forth programmer you might prefer to use @ and !. 
 * TclForth implements the [data types](data types): Constant, Variable, Array, List, String, File
-* The objecttypes are defined in [forth.fth](../source/forth.fth).  They can easily be expanded.
+* The objecttypes are defined in [forth.fth](../source/tree/master/forth.fth).  They can easily be expanded.
 
 
 
