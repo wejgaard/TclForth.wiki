@@ -1,19 +1,39 @@
-##GUI Toolkit Tk
-
 TclForth contains Tk, the widely used multi-platform  GUI toolkit (Tcl, Perl, Python, Ruby).
 
+You can use all features of Tk in TclForth Code words. And access Tk directly in Forth.
 
-##Tk in TclForth
+For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). However, for a real use of Tk you might prefer a deep look into these [books](Tcl Literature).
 
-You can pack all of Tk in TclForth Code words. And access Tk directly in Forth.
+### TclForth widgets
 
-Example: A listbox that displays the available fonts. 
-
-##Tk Listbox 
+In addition TclForth provides prototypes for Forth widgets that you can address in colon words. The Forth widgets are written with a leading upper case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
 
 
-###Step by step
-We use the tcl/tk syntax, therefore each line starts with tcl (which sends the line to the tcl interpreter).
+###Widgets in TclForth 
+
+####Forth Console
+console.fth contains Forth widgets for Window and Menus
+
+####Chess Game
+
+chess.fth. Both Forth colon and Tcl code solutions
+
+COLON
+Chessboard drawMan bindBoard
+drawChess
+
+CODE
+Panel
+
+
+
+###A detailed tutorial Example: 
+
+Build a listbox that displays the available system fonts. (Copy the code to the console).
+
+####The Listbox in Tk 
+
+We use the tcl/tk syntax, therefore each line starts with the word tcl (which sends the remaining line to the tcl interpreter).
 
 Let's create the box in a separate window.
 
@@ -35,7 +55,7 @@ Now arrange the window and widget on the screen (make it visible).
 
 	tcl pack .l.f
 
-pack is one of Tk's three geometry managers. Like everything in Tk it has a large set of attributes that are set to default values. You get a working result at once and can fine-tune later. 
+pack is one of Tk's three geometry managers. Like everything in Tk it has a large set of attributes that are initially set to default values. You get a working result at once and can fine-tune it later. 
 
 Finally define an event and its callback function (as an action script). 
 
@@ -63,7 +83,7 @@ And remove the frame of the listbox
 	tcl .l.f configure -relief flat
 
 
-###All together now in a Code word
+####All together now in a Code word
 
 
 ```
@@ -81,10 +101,10 @@ FontBox
 ```
 
 
-##TclForth Listbox
+###The TclForth Listbox
 
-The listbox in postfix notation.
-
+Here is the same listbox written in postfix notation. 
+ 
 ``` 
 : TF-FontBox {}
 	".t" "toplevel" Widget Top  "-padx 25" Top config
@@ -101,29 +121,5 @@ Code ChangeFont { w -- } $w configure -font [list [$w get [$w curselection]] 12]
 TF-FontBox
 
 ```
-
-## TclForth widgets
-
-see [tk.fth]()
-
-TF widgets in Capital, Canvas is a TF Widget (creates Tk canvas), canvas is the Tk widget.
-
-
-##Examples in TclForth 
-
-####Forth console
-console.fth
-
-####Chess game
-
-chess.fth. Both Forth colon and Tcl code solutions
-
-COLON
-Chessboard drawMan bindBoard
-drawChess
-
-CODE
-Panel
-
 
 

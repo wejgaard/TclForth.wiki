@@ -12,7 +12,7 @@
 * [Data types](Data Types)
 * [Structures](Structures)
 * [Scopes](Scopes)
-* [GUI](GUI)
+* [GUI Toolkit Tk](GUI Toolkit Tk)
 * [Tcl Literature](Tcl Literature)
 
 
