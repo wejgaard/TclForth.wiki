@@ -4,7 +4,7 @@ You can use all features of Tk in TclForth Code words. And access Tk directly in
 
 For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). However, for a real use of Tk you might prefer a deep look into these [books](Tcl Literature).
 
-### TclForth widgets
+### Forth widgets
 
 In addition TclForth provides prototypes for Forth widgets that you can address in colon words. The Forth widgets are written with a leading upper case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
 
