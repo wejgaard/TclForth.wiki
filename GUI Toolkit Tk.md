@@ -31,7 +31,7 @@ Panel
 
 Build a listbox that displays the available system fonts. (Copy the code to the console).
 
-####The Listbox in Tk 
+####The Listbox in Tk notation
 
 We use the tcl/tk syntax, therefore each line starts with the word tcl (which sends the remaining line to the tcl interpreter).
 
