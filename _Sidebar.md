@@ -1,7 +1,6 @@
 * [Readme](../blob/master/README.md)
  
 ####Introduction#
-* [Tcl&Forth]()
 * [Forth Console](Forth Console)
 * [Tour](Tour) 
 * [Words](Words) 
@@ -13,6 +12,7 @@
 * [Data types](Data Types)
 * [Structures](Structures)
 * [Scopes](Scopes)
+* [GUI](GUI)
 * [Tcl Literature](Tcl Literature)
 
 
