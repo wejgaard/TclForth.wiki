@@ -17,6 +17,8 @@ Code words interface Forth with Tcl, handle I/O, events, GUI, etc. They are defi
 
 The compiler uses the diagram to add the appropriate [stack](./stack.md) handling. The stack arguments are converted to local variables in the proc.
 
+The definition is ended by an empty line. 
+
 Example: The Forth word
 
 ```
@@ -42,6 +44,8 @@ Colon words are defined by other Forth code and colon words. They are converted 
 Again, arguments are accepted and results are returned on the parameter stack.
 
 { -- }  is stack notation.
+
+The Forth ; is optional. The definition is ended by an empty line. 
 
 Example:
 

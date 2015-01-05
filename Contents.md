@@ -10,6 +10,7 @@
 * [Data types](Data Types)
 * [Structures](Structures)
 * [Scopes](Scopes)
+* [GUI](GUI)
 * [Tcl Literature](Tcl Literature)
 
 

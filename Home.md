@@ -12,20 +12,20 @@ We can study it with a few commands in the Forth console and the resulting Tcl c
 This is the definition of a Tcl command 'write':
 
 ```
-ok> tcl proc write {text} {printnl $text}
+tcl proc write {text} {printnl $text}
 ```
 The word 'tcl' passes the following text to the Tcl interpreter.
 
 ```
-ok> tcl write "Hello World!"
+tcl write "Hello World!"
 Hello World!
-ok>
+ok
 ```
 
 Now here is the same function written as a code word in Forth.
 
 ```
-ok> Code Write { text -- }  printnl $text
+Code Write { text -- }  printnl $text
 ```
 This is compiled to
 
@@ -39,14 +39,16 @@ and again passed to the Tcl interpreter.
 Now test it the Forth way:
 
 ```
-ok> "Hello World!" Write
+"Hello World!" Write
 Hello World!
-ok>
+ok
 ```
 
 ####Discussion###
 
-The only change needed to convert a Tcl command into a Forth word was the addition of ``` "set text [pop] ;" ``` in front of the code, which turns the stack argument 'text' into a local variable with this name. And we need a stack for the parameter, of course.
+The only change needed to convert a Tcl command into a Forth word was the addition of ``` "set text [pop] ;" ``` in front of the code, which turns the stack argument 'text' into a local variable with this name. 
+
+And we need a stack for the parameter, of course.
 
 ####Forth Words###
 

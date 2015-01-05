@@ -6,70 +6,75 @@ A first view on the console and the command line. - TclForth changes the standar
 Strings need no space after the first "
 
 ```
-ok> "Hello World"
-({Hello World}) ok> . cr
+"Hello World"
+({Hello World}) ok 
+. cr
 Hello World
-ok>
+ok
 ```
 The command line evaluates immediate words.
 
 ```
-ok> 7 0 do I . loop
-0 1 2 3 4 5 6 ok>
-ok>
+7 0 do I . loop
+0 1 2 3 4 5 6 ok
+ok
 ```
 
-[Stack](Stack.md) diagrams are enclosed in braces. The parameters are treated as local variables. 
+[Stack](Stack.md) diagrams are enclosed in braces. 
+```
+: Star { -- } "*" . ;
+ok
+Star
+* ok
 
 ```
-ok> : Star { -- } "*" . ;
-ok> Star
-* ok>
+Stack parameters are local variables. 
 
 ```
-Here is a simple structure added by TclForth.
-
-```
-ok> : Stars { n -- } n times Star repeat ;
-ok> 5 Stars
+: Stars { n -- } n times Star repeat ;
+ok
+5 Stars
 * * * * * ok
-ok> : Grid { n m -- }  n times m Stars cr repeat
-ok> 3 4 Grid
+: Grid { n m -- }  n times m Stars cr repeat ;
+ok
+3 4 Grid
 * * * *
 * * * * 
 * * * * 
-ok>
+ok
+```
+Say, you want to print the stars without trailing spaces: simply redefine Star and keep the later words Stars and Grid. {} denotes an empty stack.
 
 ```
-Say, you prefer to print the grid without trailing spaces: simply redefine Star.
-
-```
-ok> : Star {} "*" ascii emit ;
-ok> 3 4 Grid
+: Star {} "*" ascii emit ;
+ok
+3 4 Grid
 ****
 ****
 ****
 
 ```
-Tcl replaces code in a loaded word. The change is active also for all dependent words. - You can change a running TclForth program.
+Tcl replaces code in a loaded word. The change is active for all dependent words. - You can change a running TclForth program.
 
 TclForth makes good use of the variable substitutions in Tcl.
 
 ```
-ok> 33 variable V
-ok> "The value of V is $V" . cr
+33 variable V
+ok
+"The value of V is $V" . cr
 The value of V is 33
-ok>
+ok
 ```
 
 Work on the GUI: Add a command to the help menu. 
 
 ```
-ok> : SayHello {} "Hello TclForth!" . cr ;ok> "Hello!" {SayHello} hMenu addcommand
+: SayHello {} "Hello TclForth!" . cr ;ok
+"Hello!" {SayHello} hMenu addcommand
 ```
 And try it.
 
-Enjoy exploring TclForth!
+Enjoy TclForth!
 
 
  

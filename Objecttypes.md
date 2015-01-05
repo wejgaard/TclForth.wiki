@@ -37,14 +37,18 @@ objecttype variable
 * If an object is used without a message, the default message {} applies.
 * You can apply several messages to the same method:
 Being a Forth programmer you might prefer to use @ and !. 
+<<<<<<< Updated upstream
 * TclForth implements the [data types](data types): Constant, Variable, Array, List, String, File
+=======
+* TclForth implements the [data types](datatypes): Constant, Variable, Array, List, String, File
+>>>>>>> Stashed changes
 * The objecttypes are defined in [forth.fth](../tree/master/source/forth.fth).  They can easily be expanded.
 
 
 
 ####Custom Objecttype File#
 
-With a little knowledge of the native Tcl you can create your own types. Like this:
+With a little knowledge of (the native language) Tcl create your own types. Say, a file type. See an example application in [data types](data types).
 
 ```
 Objecttype file  
@@ -59,11 +63,3 @@ Objecttype file
 	eof       {push [eof [lindex $obj 1]]}
 ```
 
-```
-Example:  "forth.fth" file sfile
-Use:      sfile open
-          begin sfile get .cr
-                sfile eof
-          until
-          sfile close
-```

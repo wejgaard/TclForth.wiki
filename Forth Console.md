@@ -1,11 +1,14 @@
 
-####Command Line
+####Command line
 
-The command line displays the stack content in parentheses before the prompt "ok>". Lists and strings with spaces are enclosed in braces. 
+The command line is evaluated when you press \<Enter\>. Use <Shift+Enter> to continue on the next line. 
 
-####Code Window
+If you copy source text into the console be sure to separate definitions by empty lines. 
 
-The command line is compiled to Tcl code and executed in the Tcl run time engine. You can inspect the compiled code in the code window (-> Setup menu).
+####Stack contents
+
+The command line displays the stack content in parentheses before the prompt "ok". Lists and strings with spaces are enclosed in braces. 
+
 
 ####Command History
 
@@ -13,7 +16,12 @@ Recall command lines with the up and down arrows.
 
 ####Shortcuts
 
-* Ctrl-W = Show the loaded Words (dictionary)* Ctrl-S = Clear the Stack* Ctrl-C = Clear the Console
+* Ctrl-W = Shows the loaded Words (dictionary)* Ctrl-S = Clears the Stack* Ctrl-C = Clears the Console
+
+
+####Code Window
+
+The command line is compiled to Tcl code and executed in the Tcl runtime engine. You can inspect the Tcl code in a Code Window (=> Setup menu).
 
 
 
@@ -22,8 +30,8 @@ Recall command lines with the up and down arrows.
 
 ####File 
 
-* Load Tcl source - loads a Tcl source file into the Tcl console
-* Load Forth source - loads a Forth source file into the Forth console
+* Load .tcl - loads a Tcl source file
+* Load .fth - loads a Forth source file
 
 ####Setup
 
