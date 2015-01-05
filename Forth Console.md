@@ -1,9 +1,9 @@
 
 ####Command line
 
-The command line is evaluated when you press \<Enter\>. Use <Shift+Enter> to continue on the next line. 
+The command line is evaluated when you press \<Enter\>. Use \<Shift+Enter\> to continue on the next line. 
 
-If you copy source text into the console be sure to separate definitions by empty lines. 
+If you copy source text into the console be sure to separate definitions in the text by empty lines. 
 
 ####Stack contents
 
@@ -16,7 +16,9 @@ Recall command lines with the up and down arrows.
 
 ####Shortcuts
 
-* Ctrl-W = Shows the loaded Words (dictionary)* Ctrl-S = Clears the Stack* Ctrl-C = Clears the Console
+* Ctrl-W = Shows the loaded Words (dictionary)
+* Ctrl-S = Clears the Stack
+* Ctrl-C = Clears the Console
 
 
 ####Code Window
