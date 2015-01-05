@@ -101,7 +101,7 @@ FontBox
 ```
 
 
-###The TclForth Listbox
+###The Forth Listbox
 
 Here is the same listbox written in postfix notation. 
  
