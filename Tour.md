@@ -1,5 +1,5 @@
 
-A first view on the console and the command line. 
+A first view on the console and the command line. - TclForth changes the standard Forth command line just a little:
 
 ----
 
