@@ -1,8 +1,6 @@
 TclForth contains Tk, the widely used multi-platform  GUI toolkit (Tcl, Perl, Python, Ruby).
-
-You can use all features of Tk in TclForth Code words. And access Tk directly in Forth.
-
-For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). However, for a real use of Tk you might prefer a deep look into these [books](Tcl Literature).
+You can use all features of Tk in TclForth Code words. And access Tk directly in Forth. - 
+For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). - However, for a real use of Tk you might prefer a deep look into these [books](Tcl Literature).
 
 ### Forth widgets
 
@@ -16,24 +14,15 @@ console.fth contains Forth widgets for Window and Menus
 
 ####Chess Game
 
-chess.fth. Both Forth colon and Tcl code solutions
-
-COLON
-Chessboard drawMan bindBoard
-drawChess
-
-CODE
-Panel
+Forth: Chessboard, drawMan, bindBoard, drawChess - Tk: Panel
 
 
 
 ###A detailed tutorial Example: 
 
-Build a listbox that displays the available system fonts. (Copy the code to the console).
+Build a listbox that displays the available system fonts. 
 
 ####The Listbox in Tk notation
-
-We use the tcl/tk syntax, therefore each line starts with the word tcl (which sends the remaining line to the tcl interpreter).
 
 Let's create the box in a separate window.
 
