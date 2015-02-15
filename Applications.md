@@ -1,8 +1,6 @@
 
 
-You can distribute TclForth applications as a package to load into an existing tcl run time system or as a selfcontained starpack. TclForth itself provides an example.
-
-Add your source files to the source directory and adapt the load file tfmain.tcl
+Share TclForth applications as a package to load into an existing tcl run time system. TclForth itself provides an example. Add your source files to the source directory and adapt the load file tfmain.tcl
 
 For distribution store the full source in [starpacks] (http://wiki.tcl.tk/3663).
 
@@ -17,12 +15,6 @@ Usually a starpack contains every part of the application including the source f
 | tk.fth       | A Forth interface to Tk |
 | console.fth  | The Forth console |
 | tfmain.tcl   | The load file for TclForth |
-| chess.fth    | A TclForth example application |
 
-#### TclForth Starpack #
 
-.. in the works ..
 
-#### Application Starpack #
-
-.. in the works ..
