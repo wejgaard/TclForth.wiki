@@ -1,10 +1,10 @@
 TclForth contains Tk, the widely used multi-platform  GUI toolkit (Tcl, Perl, Python, Ruby).
-You can use all features of Tk in TclForth Code words. And access Tk directly in Forth. - 
+You can use all features of Tk in TclForth Code words, and access Tk directly in Forth. - 
 For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). - However, for a real use of Tk you might prefer a deep look into these [books](Tcl Literature).
 
 ### Forth widgets
 
-In addition TclForth provides prototypes for Forth widgets that you can address in colon words. The Forth widgets are written with a leading upper case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
+In addition, TclForth provides prototypes for Forth widgets that you can address in colon words. The Forth widgets are written with a leading upper-case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
 
 
 ### Widgets in TclForth 
@@ -20,7 +20,7 @@ Forth: Chessboard, drawMan, bindBoard, drawChess - Tk: Panel
 
 ### A detailed tutorial Example: 
 
-Build a listbox that displays the available system fonts. 
+Build a list box that displays the available system fonts. 
 
 #### The Listbox in Tk notation
 
@@ -36,7 +36,7 @@ Insert the listbox as a child widget.
 
 	tcl listbox .l.f -listvariable fontlist
 
-The listvariable determines the contents of the listbox. Here it is set to a list of the system fonts.
+The list variable determines the contents of the list box. Here it is set to a list of the system fonts.
 
 	tcl set fontlist [font families]
 
@@ -44,16 +44,16 @@ Now arrange the window and widget on the screen (make it visible).
 
 	tcl pack .l.f
 
-pack is one of Tk's three geometry managers. Like everything in Tk it has a large set of attributes that are initially set to default values. You get a working result at once and can fine-tune it later. 
+pack is one of Tk's three geometry managers. Like everything in Tk, it has a large set of attributes that are initially set to default values. You get a working result at once and can fine-tune it later. 
 
-Finally define an event and its callback function (as an action script). 
+Finally, define an event and its callback function (as an action script). 
 
 	tcl bind .l.f <Double-Button-1> {
 		%W configure -font [list [%W get [%W curselection]] 12] }
 
 %W delivers the current window's id.
 
-Start fine-tuning: Change the size of the listbox.
+Start fine-tuning: Change the size of the list box.
 
 	tcl .l.f configure -height 30 -width 60
 	
@@ -67,7 +67,7 @@ A little more tuning. Insert a little margin on the left.
 
 	tcl .l configure -padx 25
 
-And remove the frame of the listbox
+And remove the frame of the list box
  
 	tcl .l.f configure -relief flat
 
@@ -92,7 +92,7 @@ FontBox
 
 ### The Forth Listbox
 
-Here is the same listbox written in postfix notation. 
+Here the same list box is written in postfix notation. 
  
 ``` 
 : TF-FontBox {}
