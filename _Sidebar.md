@@ -1,13 +1,13 @@
 * [Readme](../blob/master/README.md)
  
-####Introduction#
+#### Introduction
 * [Forth Console](Forth Console)
 * [Tour](Tour) 
 * [Words](Words) 
 * [Stack](Stack)
 
  
-####Programming#
+#### Programming
 * [Word types](Word Types)
 * [Data types](Data Types)
 * [Structures](Structures)
@@ -16,13 +16,13 @@
 * [Tcl Literature](Tcl Literature)
 
 
-####Implementation#
+#### Implementation
 * [Engine](Engine)
 * [Objecttypes](Objecttypes)
 * [Compiler](Compiler) 
 * [Applications](Applications)
 * [Chess Game](../blob/master/source/chess.fth) 
 
-####Philosophy#
+#### Philosophy
 * [Postfix](Postfix)
 
