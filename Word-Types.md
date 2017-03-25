@@ -1,7 +1,7 @@
 
 The TclForth compiler handles the following defining words.
 
-#### proc ###
+#### proc
 
 The proc is the "assembler word" of TclForth. It is defined in Tcl commands.
 
@@ -11,7 +11,7 @@ proc push {p} {
 }
 ```
 
-####Code ###
+#### Code
 
 Code words interface Forth with Tcl, handle I/O, events, GUI, etc. They are defined as Tcl procs without formal arguments. TclForth replaces the formal argument by a stack diagram. 
 
@@ -33,7 +33,7 @@ proc int {} {
 }
 ```
 
-####Colon (:)##
+#### Colon (:)
 
 Colon words are defined by other Forth code and colon words. They are converted to procs that call "Forth procs". The execution engine of Tcl is the inner interpreter of Forth.
 
@@ -72,7 +72,7 @@ proc Prompt {} {
 }
 ```
 
-#### Compiler ###
+#### Compiler
 
 As in Tcl, flow control in Forth is handled by the flow words themselves: IF THEN etc are words that are executed when the source is compiled. They are known as immediate words in Forth, TclForth calls them compilers. A compiler word executes when the source is loaded.
 
@@ -82,7 +82,7 @@ Compiler <name> <host action>
 
 The compiler words define action in the host and are written in Tcl code.
 
-#### Objecttype ###
+#### Objecttype
 
 TclForth handles data as [objecttypes](Objecttypes).
 
@@ -92,7 +92,7 @@ Objecttype <name>  <array of messages and methods>
 
 The Objecttypes replace CREATE ... DOES ...
 
-#### tcl ###
+#### tcl 
 
 ```
 tcl set x 0
