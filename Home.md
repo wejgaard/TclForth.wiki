@@ -56,7 +56,7 @@ TclForth provides the standard set of Forth words as far as they make sense. Loo
 
 #### Knowing Tcl
 
-To really use TclForth you will want some [knowledge of Tcl](Tcl literature)
+To really use TclForth you will want some [knowledge of Tcl](Tcl-literature)
 
 
 
