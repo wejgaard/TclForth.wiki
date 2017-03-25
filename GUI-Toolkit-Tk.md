@@ -7,22 +7,22 @@ For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/
 In addition TclForth provides prototypes for Forth widgets that you can address in colon words. The Forth widgets are written with a leading upper case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
 
 
-###Widgets in TclForth 
+### Widgets in TclForth 
 
-####Forth Console
+#### Forth Console
 console.fth contains Forth widgets for Window and Menus
 
-####Chess Game
+#### Chess Game
 
 Forth: Chessboard, drawMan, bindBoard, drawChess - Tk: Panel
 
 
 
-###A detailed tutorial Example: 
+### A detailed tutorial Example: 
 
 Build a listbox that displays the available system fonts. 
 
-####The Listbox in Tk notation
+#### The Listbox in Tk notation
 
 Let's create the box in a separate window.
 
@@ -72,7 +72,7 @@ And remove the frame of the listbox
 	tcl .l.f configure -relief flat
 
 
-####All together now in a Code word
+#### All together now in a Code word
 
 
 ```
@@ -90,7 +90,7 @@ FontBox
 ```
 
 
-###The Forth Listbox
+### The Forth Listbox
 
 Here is the same listbox written in postfix notation. 
  
