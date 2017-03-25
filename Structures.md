@@ -2,14 +2,14 @@
 TclForth provides the classic Forth structures as well as useful constructs courtesy of Tcl. 
 
 
-###Flow Control##
+### Flow Control
 
-####if else then#
+#### if else then
 
     : test { n -- }   n 0= if "is 0" else "not 0" then . ;
 
 
-####case of endof default endcase#
+#### case of endof default endcase
 
     : test { item -- }    
         item case 
@@ -18,42 +18,42 @@ TclForth provides the classic Forth structures as well as useful constructs cour
            default of "none" endof 
         endcase . ;
 
-###Conditional Loops#
+### Conditional Loops
 
-####begin again break#
+#### begin again break
 
     : test  { n -- }  begin n incr  n .  n 10 > if break then  again  ;
 
-####begin until#
+#### begin until
 
     : test  { n -- }  begin n incr  n .  n 10 > until  ;
 
-####begin while repeat#
+#### begin while repeat
 
     : test  { n -- }  begin n 10 < while  n incr  n . repeat  ;
     
     
 
-###Counted Loops#
+### Counted Loops
 
-####do loop I J K#
+#### do loop I J K
 
     0 variable sum  101 1 do  I sum add  loop  sum .
 
     2 0 do 12 10 do 102 100 do  I . J . K . cr loop loop loop  
 
 
-####leave#
+#### leave
 
     0 variable sum  100 0 do  I 10 > if leave then  I sum add  loop  sum .
 
 
-####times#
+#### times
 
     3 times "onemoretime" . repeat
 
 
-####foreach#
+#### foreach
 
 Use:  {data} {args} foreach ... repeat <br>
 The args are locals defined in the stack diagram.
@@ -67,7 +67,7 @@ For immediate use provide x as a global variable
     0 variable x  {1 2 3 4} {x} foreach x 7 * . repeat
 
 
-####exit = return#
+#### exit = return
 
     : count  { start limit -- }  
       begin start .  start incr  start limit > if exit then again ;
