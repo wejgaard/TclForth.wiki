@@ -1,11 +1,11 @@
 
 The parameter stack implies postfix notation. Postfix follows from transferring parameters on a stack.
 
-####Operational notation###
+#### Operational notation
 
 Postfix notes how it is done, it is operational notation that describes how the operation is performed. Prefix and infix notation must be converted by the compiler for execution on the machine.  Infix feels familiar because we are trained in infix. However, we and the CPU evaluate the expression in postfix.
 
-####Simple concatenative language###
+#### Simple concatenative language
 
   * No intermediate variables are needed to transfer arguments
   * No block markers needed
@@ -14,7 +14,7 @@ Postfix notes how it is done, it is operational notation that describes how the 
   * Definition sequence = execution sequence, easy tracing with single steps.
   * Arithmetic operations are unambigous, no parentheses needed, no operator priorities to consider.
 
-####Formal notation has a price: Complexity###
+#### Formal notation has a price: Complexity
 
 You know the result of 2 + 3, now what is 2 + 3 * 4 ? No problem either, but note that you need an additional rule, the rule of precedence of arithmetic operators. And so does the compiler. Or you could use parentheses (another rule for you and the compiler) to specify (2 + 3) * 4.
 
