@@ -1,5 +1,5 @@
 
-####Inner Interpreter#
+#### Inner Interpreter
 
 TclForth provides a simple solution for the threading of Forth code and the appropriate inner interpreter: We pass the job to Tcl. 
 
