@@ -102,8 +102,8 @@ The text after tcl is passed unchanged to the Tcl interpreter.
 
 ---
 
-Note: The *defining* words are case tolerant. You can also write code, compiler, objecttype, Tcl. - 
-However, the *defined* word names are case sensitive.
+Note: The *defining words* are case tolerant. You can also write *code, compiler, objecttype, Tcl*. - 
+However, the *defined word* names are case sensitive.
 
 
 
