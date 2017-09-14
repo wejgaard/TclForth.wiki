@@ -1,6 +1,6 @@
 TclForth contains Tk, the widely used multi-platform  GUI toolkit (Tcl, Perl, Python, Ruby).
 You can use all features of Tk in TclForth Code words, and access Tk directly in Forth. - 
-For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). - However, for a real use of Tk you might prefer a deep look into these [books](Tcl-Literature.md).
+For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/TkCmd/contents.htm). - However, for a real use of Tk you might prefer a deep look into these [books](Tcl-Literature).
 
 ### Forth widgets
 
