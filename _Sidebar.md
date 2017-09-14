@@ -13,7 +13,7 @@
 * [Structures](Structures)
 * [Scopes](Scopes)
 * [GUI Toolkit Tk](./GUI-Toolkit-Tk)
-* [Tcl Literature](Tcl-Literature)
+* [Tcl Literature](Literature)
 
 
 #### Implementation
