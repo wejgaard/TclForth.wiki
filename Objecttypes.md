@@ -37,7 +37,7 @@ objecttype variable
 * If an object is used without a message, the default message {} applies.
 * You can apply several messages to the same method:
 Being a Forth programmer you might prefer to use @ and !. 
-* TclForth implements the [data types](data types): Constant, Variable, Array, List, String, File
+* TclForth implements the [data types](data-types): Constant, Variable, Array, List, String, File
 * The objecttypes are defined in [forth.fth](../tree/master/source/forth.fth).  They can easily be expanded.
 
 
