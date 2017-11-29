@@ -15,7 +15,7 @@ proc push {p} {
 
 Code words interface Forth with Tcl, handle I/O, events, GUI, etc. They are defined as Tcl procs without formal arguments. TclForth replaces the formal argument by a stack diagram. 
 
-The compiler uses the diagram to add the appropriate [stack](./stack.md) handling. The stack arguments are converted to local variables in the proc. [data types](./data-types.md)
+The compiler uses the diagram to add the appropriate [stack](./stack.md) handling. The stack arguments are converted to local variables in the proc. 
 
 The definition is ended by an empty line. 
 
