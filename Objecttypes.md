@@ -43,7 +43,7 @@ Being a Forth programmer you might prefer to use @ and !.
 
 #### Custom Objecttype File
 
-With a little knowledge of (the native language) Tcl create your own types. Say, a file type. See an example application in [data types](data types).
+With a little knowledge of (the native language) Tcl create your own types. Say, a file type. See an example application in [data types](data-types).
 
 ```
 Objecttype file  
