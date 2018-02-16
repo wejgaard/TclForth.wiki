@@ -34,4 +34,4 @@ At the end it appends:
 
 #### Leaving results without setting a result variable ###
 
-If you exit a word with the command *return* the stack remains in its present state. This is handy if you have several return values  in a case statement. (e.g. see the word valid? in the [chess game](https://github.com/wolfwejgaard/tclforth/blob/master/source/chess.fth))
+If you exit a word with the command *return* the stack remains in its present state. This is handy if you have several return values in a case statement. (e.g. see the word *valid?* in the [chess game](https://github.com/wolfwejgaard/tclforth/blob/master/source/chess.fth))
