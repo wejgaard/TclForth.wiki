@@ -15,7 +15,7 @@ cc .
 #### variable
 
 Definition: *number* variable *name* <br>
-Commands: set add incr decr @ !
+Commands: set, add, incr, decr, @, !
 
 ```
 33 variable V
@@ -40,7 +40,7 @@ V incr V .
 Tcl provides associative arrays as collections of elements. Each element is a variable with a name and value. The element names may be arbitrary strings that are stored in a hash table. The values are any data type.
 
 Definition: {*name/value pairs*} array *name* <br>
-Commands: set incr add print names
+Commands: set, incr, add, print, names
 
 ```
 {1 11 2 22} array A
@@ -58,7 +58,7 @@ A names
 #### string
 
 Definition: *text* string *name*<br>
-Commands: set index length tolower append print hexdump first range
+Commands: set, index, length, tolower, append, print, hexdump, first, range
 
 ```
 "Hello Forth" string S
@@ -82,7 +82,7 @@ Tcl provides 16 more string commands. Add what you need to the  [objecttype](./O
 #### list
 
 Definition: *{list}* list *name*<br>
-Commands: index set ! getlist setlist append push pop length clear revert sort join print search last
+Commands: index, set, !, getlist, setlist, append, push, pop, length, clear, revert, sort, join, print, search, last
 
 ```
 {11 22 33} list L
@@ -131,7 +131,7 @@ a b c ok
 
 #### file
 Definition: *filename* file *handle*<br>
-Commands: open open-w close put get eof
+Commands: open, open-w, close, put, get, eof
 
 ```
 "forth.fth" file f
