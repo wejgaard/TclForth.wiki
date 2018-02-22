@@ -17,7 +17,7 @@ Code words interface Forth with Tcl, handle I/O, events, GUI, etc. They are defi
 
 The compiler uses the diagram to add the appropriate [stack](stack) handling. The stack arguments are converted to local variables in the proc. 
 
-The definition is ended by an empty line. 
+The definition is ended by an empty line. (You can also add an "end-code", it is optional.)
 
 Example: The Forth word
 
