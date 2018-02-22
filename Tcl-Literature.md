@@ -8,11 +8,11 @@ It is a complete revision of the first edition from 1994. Also describes Tcl ver
 
 
 #### Web
-
-[Tcl Tutorial](https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html)
+[Wikipedia - Good overview](https://en.wikipedia.org/wiki/Tcl)
 
 [Tcl Documentation](http://www.tcl.tk/man/tcl/contents.htm)
 
-[Tcl Programming e-book](http://en.m.wikibooks.org/wiki/Tcl_Programming)
+[Tcl Tutorial](https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html)
+
 
 
