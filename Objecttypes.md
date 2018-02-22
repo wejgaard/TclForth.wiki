@@ -57,4 +57,4 @@ Objecttype file
 	read      {push [read [lindex $obj 1]]}
 	eof       {push [eof [lindex $obj 1]]}
 ```
-Note the example application in [data types](data-types).
+Note how it is used in [data types](data-types).
