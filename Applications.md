@@ -17,4 +17,5 @@ Usually a starpack contains every part of the application including the source f
 | tfmain.tcl   | The load file for TclForth |
 
 
-
+#### Chess Game
+The TclForth source includes the file chess.fth. A little game meant to teach the basic chess moves. Start it with the File menu command Load .fth. 
