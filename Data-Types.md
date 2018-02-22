@@ -1,6 +1,5 @@
 
-Each data type has a private set of commands. (see [objecttypes](./Objecttypes)). If used without a command the data element delivers its value.
-
+Each TclForth data type has a private set of commands. (see [objecttypes](./Objecttypes)). If used without a command the data element delivers its value.
 
 #### constant
 Definition: *number* constant *name*
@@ -11,7 +10,6 @@ ok
 cc .
 88 ok 
 ````
-
 #### variable
 
 Definition: *number* variable *name* <br>
@@ -31,10 +29,7 @@ V incr V .
 \ and also
 77 V ! V @ .
 77 ok
-
 ```
-
-
 #### array
 
 Tcl provides associative arrays as collections of elements. Each element is a variable with a name and value. The element names may be arbitrary strings that are stored in a hash table. The values are any data type.
@@ -74,10 +69,9 @@ Hello Forth, how are you? ok
 (11) ok
 2 + "end" S range .
 how are you? ok
-
-
 ```
-Tcl provides 16 more string commands. Add what you need to the  [objecttype](./Objecttypes).
+Tcl provides 16 more string commands. Add what you need to your TclForth [objecttype](./Objecttypes).
+Tcl is a rich system. TclForth comes with what I thought to be useful. There is a lot more available.
 
 #### list
 
@@ -125,8 +119,6 @@ L getlist
 55 bb aa 33 22 ok
 {a b c} L setlist L getlist .
 a b c ok
-
-
 ```
 
 #### file
