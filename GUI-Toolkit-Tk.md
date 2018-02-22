@@ -4,7 +4,7 @@ For a quick overview of the Tk command set see [here](http://www.tcl.tk/man/tcl/
 
 ### Forth widgets
 
-In addition, TclForth provides prototypes for Forth widgets that you can address in colon words. The Forth widgets are written with a leading upper-case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
+In addition, TclForth includes prototypes for Forth widgets that you can address in Colon words. The Forth widgets are written with a leading upper-case to discriminate from the Tk notation (e.g. Canvas versus canvas) 
 
 
 ### Widgets in TclForth 
@@ -14,7 +14,7 @@ console.fth contains Forth widgets for Window and Menus
 
 #### Chess Game
 
-Forth: Chessboard, drawMan, bindBoard, drawChess - Tk: Panel
+chess.fth contains Chessboard, drawMan, bindBoard, drawChess - Tk: Panel
 
 
 
@@ -28,7 +28,7 @@ Let's create the box in a separate window.
 
 	tcl toplevel .l
 
-.l is the internal name. Use it now to add a title.
+.l is the internal name. Use it to add a title.
 
 	tcl wm title .l "The Font Box"
 
@@ -36,7 +36,7 @@ Insert the listbox as a child widget.
 
 	tcl listbox .l.f -listvariable fontlist
 
-The list variable determines the contents of the list box. Here it is set to a list of the system fonts.
+The list variable determines the contents of the list box. Make i a list of the system fonts.
 
 	tcl set fontlist [font families]
 
@@ -72,7 +72,7 @@ And remove the frame of the list box
 	tcl .l.f configure -relief flat
 
 
-#### All together now in a Code word
+#### All together now in a TclForth Code word
 
 
 ```
@@ -92,7 +92,7 @@ FontBox
 
 ### The Forth Listbox
 
-Here the same list box is written in postfix notation. 
+Here is the same list box in postfix notation as a Forth colon word. 
  
 ``` 
 : TF-FontBox {}
