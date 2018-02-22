@@ -74,7 +74,7 @@ proc Prompt {} {
 
 #### Compiler
 
-As in Tcl, flow control in Forth is handled by the flow words themselves: IF THEN etc are words that are executed when the source is compiled. They are known as immediate words in Forth, TclForth calls them compilers. A compiler word executes when the source is loaded.
+As in Forth, flow control in Tcl is handled by the flow words themselves: IF THEN etc are words that are executed when the source is compiled. They are known as immediate words in Forth, TclForth calls them compilers. A compiler word executes when the source is loaded.
 
 ```
 Compiler <name> <host action>
