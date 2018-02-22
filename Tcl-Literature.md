@@ -12,7 +12,7 @@ It is a complete revision of the first edition from 1994. Also describes Tcl ver
 
 [Tcl Documentation](http://www.tcl.tk/man/tcl/contents.htm)
 
-[Tcl Tutorial](https://www.tcl.tk/man/tcl8.5/tutorial/tcltutorial.html)
+
 
 
 
