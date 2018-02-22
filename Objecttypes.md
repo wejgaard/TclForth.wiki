@@ -43,7 +43,7 @@ Being a Forth programmer you might prefer to use @ for get and ! for set.
 
 #### Custom Objecttype File
 
-With a little knowledge of (the native language) Tcl create your own types. Say, a file type. See an example application in [data types](data-types).
+With a little knowledge of (the native language) Tcl create your own types, say, a file type. 
 
 ```
 Objecttype file  
@@ -57,4 +57,4 @@ Objecttype file
 	read      {push [read [lindex $obj 1]]}
 	eof       {push [eof [lindex $obj 1]]}
 ```
-
+Note the example application in [data types](data-types).
