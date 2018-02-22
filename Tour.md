@@ -20,7 +20,7 @@ The command line evaluates immediate words.
 ok
 ```
 
-[Stack](Stack) diagrams are enclosed in braces. 
+[Stack](https://github.com/wejgaard/TclForth/wiki/stack) diagrams are enclosed in braces. 
 ```
 : Star { -- } "*" . ;
 ok
