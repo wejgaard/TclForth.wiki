@@ -20,7 +20,7 @@ The command line evaluates immediate words.
 ok
 ```
 
-[Stack](Stack.md) diagrams are enclosed in braces. 
+[Stack](Stack) diagrams are enclosed in braces. 
 ```
 : Star { -- } "*" . ;
 ok
