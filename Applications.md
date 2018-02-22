@@ -2,7 +2,7 @@
 
 Share TclForth applications as a package to load into an existing tcl run time system. TclForth itself provides an example. Add your source files to the source directory and adapt the load file tfmain.tcl
 
-For distribution store the full source in [starpacks](http://wiki.tcl.tk/3663).
+For distribution include the source in [starpacks](http://wiki.tcl.tk/3663).
 
 #### Source Files ##
 
