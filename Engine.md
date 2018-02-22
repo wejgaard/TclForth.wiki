@@ -7,4 +7,4 @@ Colon words are Tcl procs that call Forth procs. The Forth proc is defined by ca
 
 The inner interpreter of Tcl is also the inner interpreter of Forth. 
 
-If this is not immediately clear ..., see the [Implementation of TclForth](http://wiki.tcl.tk/37199) in the Tcl'ers wiki. 
+If this is not immediately clear ..., see the [Implementation of TclForth](http://wiki.tcl.tk/37199) for the full story. 
