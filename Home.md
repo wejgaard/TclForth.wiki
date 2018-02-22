@@ -9,13 +9,12 @@ Tcl commands and Forth words are closely related. Both are called by their inter
 
 You can study it with a few commands in the Forth console and the resulting Tcl code in the Codewindow.  (Open the Codewindow in the Setupmenu).
 
-This is the definition of a Tcl command 'write':
+This is the definition of a Tcl command 'write' in the Forth console
 
 ```
 tcl proc write {text} {printnl $text}
 ```
-The word 'tcl' passes the following text to the Tcl interpreter.
-
+*Note: The initial word* tcl *passes the following text to the Tcl-interpreter* 
 ```
 tcl write "Hello World!"
 Hello World!
@@ -35,6 +34,8 @@ set text [pop] ; printnl $text
 }
 ```
 and again passed to the Tcl interpreter.
+
+*Note: Tcl and thus also TclForth names are case-sensitive.*
 
 Now test it the Forth way:
 
