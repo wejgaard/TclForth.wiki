@@ -11,7 +11,7 @@ String commands are subcommands to a general command string, list commands are g
 
 #### TclForth Objecttypes
 
-TclForth provides a uniform way to handle the Tcl data types as objects that respond to private methods. TclForth objecttypes are static classes that create instances and apply methods.
+TclForth provides a uniform way to handle the Tcl data types as objects that respond to private methods. TclForth objecttypes are static classes that create instances and apply methods. 
 
 * *string* length<br>
 * *list* length
