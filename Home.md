@@ -14,7 +14,7 @@ This is the definition of a Tcl command 'write' in the Forth console
 ```
 tcl proc write {text} {printnl $text}
 ```
-*Note: The initial word* tcl *passes the following text to the Tcl-interpreter* 
+Note: The initial word *tcl* passes the following text to the Tcl-interpreter 
 ```
 tcl write "Hello World!"
 Hello World!
