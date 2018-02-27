@@ -1,8 +1,8 @@
 * [Readme](../blob/master/README.md)
  
 #### Introduction
-* [Forth Console](./Forth-Console)
 * [Tour](Tour) 
+* [Forth Console](./Forth-Console)
 * [Words](Words) 
 * [Stack](Stack)
 
