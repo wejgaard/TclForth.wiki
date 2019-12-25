@@ -12,12 +12,13 @@ Here is a Tcl command 'write' defined and used in the Forth console.
 ```
 tcl proc write {text} {printnl $text}
 ```
-The initial word *tcl* passes the subsequent text to the Tcl-interpreter 
+
 ```
 tcl write "Hello World!"
 Hello World!
 ok
 ```
+The initial word *tcl* passes the subsequent text to the Tcl-interpreter. 
 
 The same function as a code word in Forth:
 
