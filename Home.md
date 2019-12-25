@@ -7,7 +7,7 @@ Tcl uses formal prefix notation for command arguments and an infix interpreter f
 
 Study it with a few commands in the Forth console and the resulting Tcl code in the Code window (open it in the Setup menu).
 
-Here is a Tcl command 'write' defined in the Forth console.
+Here is a Tcl command 'write' defined and then used in the Forth console.
 
 ```
 tcl proc write {text} {printnl $text}
