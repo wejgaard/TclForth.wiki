@@ -31,7 +31,7 @@ proc Write {} {
 set text [pop] ; printnl $text
 }
 ```
-and passes it the the Tcl interpreter.
+and passes the code to the Tcl interpreter.
 
 *Tcl and thus TclForth names are case-sensitive.*
 
