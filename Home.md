@@ -24,14 +24,14 @@ The same function as a code word in Forth:
 ```
 Code Write { text -- }  printnl $text
 ```
-which TclForth compiles into
+TclForth compiles it into
 
 ```
 proc Write {} {
 set text [pop] ; printnl $text
 }
 ```
-and passes to the Tcl interpreter.
+and passes it the the Tcl interpreter.
 
 *Tcl and thus TclForth names are case-sensitive.*
 
