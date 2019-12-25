@@ -46,7 +46,7 @@ ok
 
 The only change needed to convert the Tcl command into a Forth word was the addition of ``` "set text [pop] ;" ``` in front of the code, which turns the stack argument 'text' into a *local variable* with this name.  And we need a *stack* for the parameter, of course.
 
-Now, the Forth definition of a text message is ." text", which TclForth handles with the compiler word .":
+Now, the Forth definition of a text message is ." text", which we get with a compiler word ." 
 
 ```
 Compiler ."  
