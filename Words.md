@@ -17,4 +17,4 @@ The source files of TclForth serve as documentation of the system.
 
 #### Dictionary
 
-Use the Help menu to display the current words in the TclForth dictionary.
+Use the Help menu to display the available TclForth words and the Tcl commands for code words.
