@@ -4,7 +4,7 @@
 The command line is evaluated when you press \<Enter\>. 
 Use \<Shift+Enter\> to continue the command on the next line. 
 
-If you copy source text into the console, end definitions by an empty line. 
+If you copy source text into the console, end definitions by empty lines. 
 
 #### Stack contents
 
