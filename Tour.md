@@ -1,5 +1,4 @@
-
-A first view on the console and the command line. - TclForth changes the standard Forth command line a little:
+TclForth changes the standard Forth command line just a little:
 
 ----
 
@@ -73,8 +72,6 @@ Changing the GUI: Add a command to the help menu.
 ok
 "Hello!" {SayHello} hMenu addcommand
 ```
-
-Enjoy TclForth!
 
 
  
