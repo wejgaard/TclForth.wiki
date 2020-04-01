@@ -27,7 +27,8 @@ Recall command lines with the up and down arrows.
 
 #### Code Window
 
-The command line is compiled to Tcl code and executed in the Tcl runtime engine. 
+The command line is compiled to Tcl code and executed in the Tcl runtime engine.
+ 
 You can inspect the Tcl code in a Code Window (open it in the Setup menu).
 
 
