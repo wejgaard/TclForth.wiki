@@ -9,6 +9,7 @@ If you copy source text into the console, end definitions by empty lines.
 #### Stack contents
 
 The command line displays the stack content in parentheses before the prompt "ok". 
+
 Lists and strings containing spaces are enclosed in braces. 
 
 
