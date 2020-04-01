@@ -1,13 +1,15 @@
 
 #### Command line
 
-The command line is evaluated when you press \<Enter\>. Use \<Shift+Enter\> to continue on the next line. 
+The command line is evaluated when you press \<Enter\>. 
+Use \<Shift+Enter\> to continue the command on the next line. 
 
-If you copy source text into the console be sure to separate definitions in the text by empty lines. 
+If you copy source text into the console, end definitions by an empty line. 
 
 #### Stack contents
 
-The command line displays the stack content in parentheses before the prompt "ok". Lists and strings with spaces are enclosed in braces. 
+The command line displays the stack content in parentheses before the prompt "ok". 
+Lists and strings containing spaces are enclosed in braces. 
 
 
 #### Command History
@@ -23,8 +25,8 @@ Recall command lines with the up and down arrows.
 
 #### Code Window
 
-The command line is compiled to Tcl code and executed in the Tcl runtime engine. You can inspect the Tcl code in a Code Window (=> Setup menu).
-
+The command line is compiled to Tcl code and executed in the Tcl runtime engine. 
+You can inspect the Tcl code in a Code Window (open it in the Setup menu).
 
 
 ### Menus
