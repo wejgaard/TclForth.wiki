@@ -1,5 +1,5 @@
 
-A first view on the console and the command line. - TclForth changes the standard Forth command line just a little:
+A first view on the console and the command line. - TclForth changes the standard Forth command line a little:
 
 ----
 
@@ -43,7 +43,7 @@ ok
 * * * * 
 ok
 ```
-Say, you want to print the stars without trailing spaces: simply redefine Star and keep the later words Stars and Grid. {} denotes an empty stack.
+Say, you want to print the stars without trailing spaces: redefine Star and keep the later words Stars and Grid. {} denotes an empty stack.
 
 ```
 : Star {} "*" ascii emit ;
@@ -56,7 +56,7 @@ ok
 ```
 Tcl replaces code in a loaded word. The change is active for all dependent words. - You can change a running TclForth program.
 
-TclForth makes good use of the variable substitutions in Tcl.
+TclForth uses the variable substitutions of Tcl.
 
 ```
 33 variable V
@@ -66,14 +66,13 @@ The value of V is 33
 ok
 ```
 
-Work on the GUI: Add a command to the help menu. 
+Changing the GUI: Add a command to the help menu. 
 
 ```
 : SayHello {} "Hello TclForth!" . cr ;
 ok
 "Hello!" {SayHello} hMenu addcommand
 ```
-And try it.
 
 Enjoy TclForth!
 
