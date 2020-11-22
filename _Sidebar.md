@@ -23,6 +23,9 @@
 * [Applications](Applications)
 * [Chess Game](../blob/master/source/chess.fth) 
 
+#### Discussion
+* [tclForth from a traditional Forth point of View]()
+
 #### Philosophy
 * [Postfix](Postfix)
 
