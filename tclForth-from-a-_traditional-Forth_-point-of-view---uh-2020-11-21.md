@@ -1,6 +1,3 @@
-# tclForth from a _traditional Forth_ point of view   uh 2020-11-21
-
-
 ## Redefinitions
 
 In traditional Forth you can do _redefinitions_, i.e. if you define a word with an existing name, stil a new word is created and the old name is shadowed and no longer accessible in the dictionary. Other words that use the old word continue to do so.
