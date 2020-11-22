@@ -24,7 +24,7 @@
 * [Chess Game](../blob/master/source/chess.fth) 
 
 #### Discussion
-* [tclForth from a traditional Forth point of View](./A-traditional-Forth-point-of-view--/--uh-20201121)
+* [A traditional Forth point of View](./A-traditional-Forth-point-of-view--/--uh-20201121)
 
 #### Philosophy
 * [Postfix](Postfix)
