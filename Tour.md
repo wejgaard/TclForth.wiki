@@ -69,7 +69,7 @@ Changing the GUI: Add a command to the help menu.
 
 ```
 : SayHello {} "Hello TclForth!" . cr ;
-ok
+
 "Hello!" {SayHello} hMenu addcommand
 ```
 
